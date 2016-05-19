@@ -3,5 +3,5 @@
 * [Main project page](http://pazaan.github.io/640gAndroidUploader/)
 
 #####Getting Started
-* Prerequisites
-* Installation
+* [Prerequisites](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Prerequisites)
+* [Installation](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Installation)
