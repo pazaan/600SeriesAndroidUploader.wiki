@@ -1,23 +1,35 @@
+# Nightscout website software
+To view BG and other data you will need to set up a working [Nightscout](https://github.com/nightscout/cgm-remote-monitor) website. 
++ *Note - If you wish to see the pump IOB in your Nightscout website, you will need to deploy the `dev` branch*
+
 # Required Hardware
-* An Android Phone with Android 4.0.3 or above with USB OTG (On-The-Go) capability 
-* A USB OTG cable - Micro USB Male to USB A Female (e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)
-* A spare* Bayer Contour Next Link 2.4 meter  
-* A Medtronic 640g insulin pump with the remote bolus feature disabled**  
 
-\* It is highly recommended that you do not use your main BG meter to monitor your device  
-\** To disable your 640g's remote bolus feature:  
-1. Make sure that your pump and compatible Bayer meter are connected.  
-2. Go to the Remote Bolus screen on the 640g: Menu > Utilities > Remote Bolus  
-3. Select Remote Bolus to turn the feature off  
-4. Select Save  
+## Android device
+This must have the following minimum features
++ Android 4.0.3 or above 
++ USB OTG (On-The-Go) capability   
+ + *Note - this is essential and is sometimes difficult information to track down*
 
-# Required Software
-* A working [Nightscout](https://github.com/nightscout/cgm-remote-monitor) website. If you wish to see the pump IOB in your Nightscout site, you will need to deploy the `dev` branch
+#### Known working Android devices
++ Samsung J1 Ace
++ Sony Z3 Compact
+ + *Please tell us about other phones/devices you have used successfully* 
 
-## Known working Android models
-* Samsung J1 Ace
-* Sony Z3 Compact
+#### Known working Android firmware
++ KitKat (4.4)
++ Lollipop (5.1)
 
-## Known working Android firmware
-* KitKat (4.4)
-* Lollipop (5.1)
+## USB OTG cable
+This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.
++ *e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)*
+
+## A *spare* Contour Next Link 2.4 meter  
+It is strongly recommended that you do not use your main BG meter to monitor your device  
+
+## Medtronic 640G insulin pump 
+Although the 640gAndroidUploader only reads status information via the CNL, to help ensure safety it is strongly recommended that you disable the remote bolus feature:
+ 1. Make sure that your pump and compatible CNL meter are connected
+ 1. Go to the Remote Bolus screen on the 640G: Menu > Utilities > Remote Bolus  
+ 1. Select Remote Bolus to turn the feature off  
+ 1. Select Save  
+
