@@ -2,6 +2,9 @@
 To view BG and other data you will need to set up a working [Nightscout](https://github.com/nightscout/cgm-remote-monitor) website. 
 + *Note - If you wish to see the pump IOB in your Nightscout website, you will need to deploy the `dev` branch*
 
+If you are not familiar with Nightscout [start here](http://www.nightscout.info/).
+
+
 # Required Hardware
 
 ## Android device
@@ -23,8 +26,8 @@ This must have the following minimum features
 This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.
 + *e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)*
 
-## A *spare* Contour Next Link 2.4 meter  
-It is strongly recommended that you do not use your main BG meter to monitor your device  
+## Contour Next Link 2.4 BG meter  
+It is strongly recommended to use a *spare* CNL meter for monitoring your 640G - do not use your main BG meter
 
 ## Medtronic 640G insulin pump 
 Although the 640gAndroidUploader only reads status information via the CNL, to help ensure safety it is strongly recommended that you disable the remote bolus feature:
