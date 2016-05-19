@@ -13,6 +13,8 @@ In order to take part in the programme we ask that you please:
 
 + Keep support queries contained to this submission process during the beta test, so that the developers can efficiently identify issues and focus on getting a release candidate with fixes out to everyone as soon as possible
 
++ Be comfortable with the fact that [support will not always be available](https://github.com/pazaan/640gAndroidUploader/wiki/Support)
+
 ## Disclaimer And Warning
 
 This application communicates directly with your 640G pump via the CNL. It only requests for a status update, using similar techniques to those used during a CareLink upload, and during Alpha testing no safety issues have been found.
