@@ -27,7 +27,8 @@ This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL 
 + *e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)*
 
 ## Contour Next Link 2.4 BG meter  
-It is strongly recommended to use a *spare* CNL meter for monitoring your 640G - do not use your main BG meter
+It is strongly recommended to use a *spare* CNL meter for uploading data from your 640G - do not use your main BG meter
++ Note - the CNL meter must have been registered with the [European CareLink website](https://carelink.minimed.eu), i.e. it must have been used for at least one successful upload of BG meter or pump data
 
 ## Medtronic 640G insulin pump 
 Although the 640gAndroidUploader only reads status information via the CNL, to help ensure safety it is strongly recommended that you disable the remote bolus feature:
