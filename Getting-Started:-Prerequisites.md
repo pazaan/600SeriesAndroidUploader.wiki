@@ -16,7 +16,7 @@ This must have the following minimum features
 #### Known working Android devices
 + Samsung J1 Ace
 + Sony Z3 Compact
- + *Please tell us about other phones/devices you have used successfully* 
+ + *Please [tell us about](https://github.com/pazaan/640gAndroidUploader/wiki/Support) other phones/devices you have used successfully* 
 
 #### Known working Android firmware
 + KitKat (4.4)
