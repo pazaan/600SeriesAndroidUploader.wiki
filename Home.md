@@ -1,4 +1,4 @@
-Direct Nightscout access is now available for the Medtronic 640G in a Beta Release Android application! 
+Direct Nightscout access is now available for the Medtronic 640G in a *Beta Release* Android application! 
 
 This is where you'll find up-to-date information on this evolving Nightscout solution.
 
