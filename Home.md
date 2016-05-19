@@ -6,5 +6,3 @@ The app communicates to your insulin pump using the Contour Next Link 2.4 USB st
 Documentation
 ===
 Documentation can be found on this wiki. Please see the sidebar to the right for navigation.
-
-> All product names, trademarks, servicemarks, registered trademarks, and registered servicemarks are the property of their respective owners, which are in no way associated or affiliated with this project. Product names are used solely for the purpose of identification. Use of these names does not imply any co-operation or endorsement.
