@@ -13,14 +13,10 @@ This must have the following minimum features
 + USB OTG (On-The-Go) capability   
  + *Note - this is essential and is sometimes difficult information to track down*
 
-#### Known working Android devices
-+ Samsung J1 Ace
-+ Sony Z3 Compact
+#### Known working Android devices and firmware
++ Samsung J1 Ace (KitKat - v4.4)
++ Sony Z3 Compact (Lollipop - v5.1)
  + *Please [tell us about](https://github.com/pazaan/640gAndroidUploader/wiki/Support) other phones/devices you have used successfully* 
-
-#### Known working Android firmware
-+ KitKat (4.4)
-+ Lollipop (5.1)
 
 ## USB OTG cable
 This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.
