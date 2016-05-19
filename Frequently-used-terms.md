@@ -4,8 +4,11 @@
 |BG         |Blood glucose|
 |CGM        |Continuous Glucose Monitor|
 |CNL        |Contour Next Link|
-|OTG        |On-the-go - a USB feature which allows either device to take control of the data transfer|
-|RF|Radio Frequency|
-|SGV|Sensor glucose value. Refers to the value derived from a CGM sensor|
-|URI / URL|Uniform Resource Identifier / Locator. Path to a resource accessed over the internet / network|
-|USB|Universal Serial Bus|
+|FAQ        |Frequently asked questions|
+|Firmware   |Software in electronic devices|
+|OTG        |"On-the-go" a USB feature which allows either device to take control of the data transfer|
+|RF         |Radio Frequency|
+|SBC        |Single board computer|
+|SGV        |Sensor glucose value - refers to the value derived from a CGM sensor|
+|URI / URL  |Uniform Resource Identifier / Locator - refers to the path to a resource accessed over the internet / network|
+|USB        |Universal Serial Bus|
