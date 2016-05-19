@@ -16,6 +16,8 @@
 
 ## Known working Android models
 * Samsung J1 Ace
+* Sony Z3 Compact
 
 ## Known working Android firmware
 * KitKat (4.4)
+* Lollipop (5.1)
