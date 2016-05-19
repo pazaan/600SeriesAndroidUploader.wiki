@@ -16,4 +16,4 @@ This guide will cover how to set up 640gAndroidUploader to send CGM and pump sta
 * You should see a status message in the log area below the buttons, and the top section should update with status information from your pump
 * Your numbers should arrive on Nightscout within a minute or two.
 
-Enjoy your data in the Nightscout cloud :)
+Enjoy your data in the Nightscout cloud 😃 
