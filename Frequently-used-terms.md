@@ -6,6 +6,7 @@ CGM       |Continuous Glucose Monitor
 CNL       |Contour Next Link
 FAQ       |Frequently asked questions
 Firmware  |Software in electronic devices
+IOB       |Insulin on board - a calculation of how much insulin from boluses remains in the body
 OTG       |"On-the-go" a USB feature which allows either device to take control of the data transfer
 RF        |Radio Frequency
 SBC       |Single board computer
