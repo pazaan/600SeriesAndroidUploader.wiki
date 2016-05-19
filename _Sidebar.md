@@ -1,10 +1,11 @@
 ##### Quick Links
 * [Wiki Home](https://github.com/pazaan/640gAndroidUploader/wiki)
-* [Main project page](http://pazaan.github.io/640gAndroidUploader/)
 
 ##### Getting Started
 * [Prerequisites](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Prerequisites)
 * [Installation](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Installation)
+
+##### [Beta Test programme](https://github.com/pazaan/640gAndroidUploader/wiki/Beta-test-programme)
 
 ##### Support
 * [Getting Support](https://github.com/pazaan/640gAndroidUploader/wiki/Support)
