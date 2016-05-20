@@ -1,13 +1,14 @@
 Term      |Meaning
 ----------|-----------------
 APK       |Android application package
-BG        |Blood glucose
+BG/BGL    |Blood glucose
 CGM       |Continuous Glucose Monitor
 CNL       |Contour Next Link
 FAQ       |Frequently asked questions
 Firmware  |Software in electronic devices
 IOB       |Insulin on board - a calculation of how much insulin from boluses remains in the body
 OTG       |"On-the-go" a USB feature which allows either device to take control of the data transfer
+OS        |Operating System
 RF        |Radio Frequency
 SBC       |Single board computer
 SGV       |Sensor glucose value - refers to the value derived from a CGM sensor
