@@ -1,5 +1,19 @@
-+ Samsung Galaxy S4 GT-I9505 (5.0 Lollipop)
-+ Samsung J1 Ace (4.4 KitKat)
-+ Sony Z3 Compact (5.1 Lollipop)
-+ Motorola Moto G 2nd generation (6.0 Marshmallow)
-  + Please [tell us about other](Support) phones/devices you have used successfully
+Android devices (with OS versions) that have been confirmed to work with the uploader:
+
++ Motorola Moto G 2nd generation (6.0)
++ Samsung Galaxy S5 (5.0)
++ Samsung Galaxy S4 GT-I9505 (5.0)
++ Samsung J1 Ace (4.4)
++ Sony Z3 Compact (5.1)
+  + *Please [tell us about other](Support) phones/devices you have used successfully*
+
+<br>
+
+Android OS name |Versions
+----------------|--------
+Marshmallow | 6.0
+Lollipop | 5.0, 5.1
+KitKat | 4.4
+Jelly Bean |4.1, 4.2, 4.3
+Ice Cream Sandwich | 4.0    
+*Note - 4.0.3 minimum version required*
