@@ -3,6 +3,7 @@
 
 ##### Getting Started
 + [Prerequisites](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Prerequisites)
+ + [Compatible Android devices](Compatible Android devices and firmware)
 + [Installation](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Installation)
 
 ##### Project Info
