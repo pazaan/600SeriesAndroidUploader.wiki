@@ -3,6 +3,7 @@ Android devices (with OS versions) that have been confirmed to work with the upl
 + Motorola Moto G 2nd generation (6.0)
 + Samsung Galaxy S5 (5.0)
 + Samsung Galaxy S4 GT-I9505 (5.0)
++ Samsung Galaxy S3 GT-I9305 (4.4)
 + Samsung J1 Ace (4.4)
 + Sony Z3 Compact (5.1)
 
