@@ -4,10 +4,12 @@ This guide will cover how to set up 640gAndroidUploader to send CGM and pump sta
 Please make sure that you have everything you need as outlined on the [prerequisites page](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Prerequisites).
 
 ## Preparing
-1. Turn on your Android device, ensure the battery is well charged, and that you are connected to Wi-Fi
+1. On your pump check that the time is set correctly
+  + *Glucose readings with timestamps from the future will cause problems for your Nightscout website!*
+1. Turn on your Android device, ensure the battery is well charged, that you are connected to Wi-Fi, and that its time set correctly
 1. Navigate to `Settings > Security`
 1. Turn on the `Unknown Sources` setting (this allows you to install APK files from outside of the Google Play Store)  
- *Note - you can turn this off again after you have completed the APK installation*
+ + *Note - you can turn this off again after you have completed the APK installation*
  
 ## Install the APK 
 1. Download the APK to your device from [here](https://github.com/pazaan/640gAndroidUploader/releases/)
