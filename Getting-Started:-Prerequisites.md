@@ -16,6 +16,7 @@ This must have the following minimum features
 #### Known working Android devices and firmware
 + Samsung J1 Ace (KitKat - v4.4)
 + Sony Z3 Compact (Lollipop - v5.1)
++ Motorola Moto G (2nd Generation) (Marshamallow - v6.0)
  + *Please [tell us about](https://github.com/pazaan/640gAndroidUploader/wiki/Support) other phones/devices you have used successfully* 
 
 ## USB OTG cable
