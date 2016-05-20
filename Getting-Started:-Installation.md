@@ -10,7 +10,7 @@ Please make sure that you have everything you need as outlined on the [prerequis
  *Note - you can turn this off again after you have completed the APK installation*
  
 ## Install the APK 
-1. Download the APK to your device
+1. Download the APK to your device from [here](https://github.com/pazaan/640gAndroidUploader/releases/)
 1. Open the APK and accept the app's access rights
 
 ## Configuring the app
