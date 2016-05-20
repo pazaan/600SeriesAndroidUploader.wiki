@@ -14,6 +14,7 @@ This must have the following minimum features
  + *Note - this is essential and is sometimes difficult information to track down*
 
 #### Known working Android devices and firmware
++ Samsung Galaxy S4 GT-I9505 (Lollipop 5.0.1)
 + Samsung J1 Ace (KitKat - v4.4)
 + Sony Z3 Compact (Lollipop - v5.1)
 + Motorola Moto G (2nd Generation) (Marshamallow - v6.0)
@@ -33,4 +34,3 @@ Although the 640gAndroidUploader only reads status information via the CNL, to h
  1. Go to the Remote Bolus screen on the 640G: Menu > Utilities > Remote Bolus  
  1. Select Remote Bolus to turn the feature off  
  1. Select Save  
-
