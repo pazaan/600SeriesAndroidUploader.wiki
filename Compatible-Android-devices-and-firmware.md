@@ -5,7 +5,8 @@ Android devices (with OS versions) that have been confirmed to work with the upl
 + Samsung Galaxy S4 GT-I9505 (5.0)
 + Samsung J1 Ace (4.4)
 + Sony Z3 Compact (5.1)
-  + *Please [tell us about other](Support) phones/devices you have used successfully*
+
+*Please [tell us about other](Support) phones/devices you have used successfully*
 
 <br>
 
