@@ -13,7 +13,7 @@ This must have the following minimum features
 + USB OTG (On-The-Go) capability   
  + *Note - this is essential and is sometimes difficult information to track down*
 
-##### See this list of [Compatible Android devices and firmware](Compatible Android devices and firmware)
+###### See this list of [Compatible Android devices and firmware](Compatible Android devices and firmware)
 
 ## USB OTG cable
 This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.
