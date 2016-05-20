@@ -21,8 +21,8 @@ Please make sure that you have everything you need as outlined on the [prerequis
  1. Select the BG units you want to use - mg/dl or mmol/l
  1. Set the `REST API Upload` option to `on` 
  1. Set the `API BASE URL` to `yourapisecret@https://your.nightscout.site/api/v1/`
+ 1. Set 'Wifi hack' to off
 
- <!--   ToDo : Wifi hack setting    -->
  Click the Back Arrow to return to the app's main screen
 
 1. Plug in your Contour Next Link 2.4 to your Android device using the OTG cable
