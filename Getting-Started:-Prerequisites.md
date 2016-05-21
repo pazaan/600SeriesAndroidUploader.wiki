@@ -9,11 +9,11 @@ If you are not familiar with Nightscout [start here](http://www.nightscout.info/
 
 ## Android device
 This must have the following minimum features
-+ Android 4.0.3 or above 
 + USB OTG (On-The-Go) capability   
  + *Note - this is essential and is sometimes difficult information to track down*
++ Android 4.0.3 or above 
 
-###### See this list of [Compatible Android devices and firmware](Compatible Android devices and firmware)
+###### See this list of user tested [Compatible Android devices and firmware](Compatible Android devices and firmware)
 
 ## USB OTG cable
 This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.
