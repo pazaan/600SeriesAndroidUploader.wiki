@@ -9,6 +9,7 @@
 ##### Project Info
 + [Beta Test programme](https://github.com/pazaan/640gAndroidUploader/wiki/Beta-test-programme)
 + [Contributing](https://github.com/pazaan/640gAndroidUploader/blob/master/CONTRIBUTING.md)
++ [Releases](https://github.com/pazaan/640gAndroidUploader/releases)
 
 ##### Support
 + [FAQ](https://github.com/pazaan/640gAndroidUploader/wiki/FAQ)
