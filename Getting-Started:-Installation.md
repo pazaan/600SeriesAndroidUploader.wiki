@@ -1,13 +1,10 @@
 # Installation
-This guide will cover how to set up 640gAndroidUploader to send CGM and pump status data to your Nightscout site. 
+This guide will cover how to set up 640gAndroidUploader on your Android device to send CGM and pump data to your Nightscout website. 
 
 Please make sure that you have everything you need as outlined on the [prerequisites page](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Prerequisites).
 
 ## Preparing
-1. Ensure that the batteries are well charged on all the devices you will be using - CNL, pump, Android device
-1. On your pump check that the time is set correctly
-  + *Glucose readings with timestamps from the future will cause problems for your Nightscout website!*
-1. On your Android device, ensure that it's connected to Wi-Fi, and that the time is set correctly
+1. On your Android device, check the battery is well charged, ensure that it's connected to Wi-Fi, and that the time is set correctly
 1. Navigate to `Settings > Security`
 1. Turn on the `Unknown Sources` setting (this allows you to install APK files from outside of the Google Play Store)  
  + *Note - you can turn this off again after you have completed the APK installation*
