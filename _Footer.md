@@ -6,7 +6,7 @@
 
 + Use of code from github.com is without warranty or formal support of any kind. Please review this repository's [LICENSE](https://github.com/pazaan/640gAndroidUploader/blob/master/LICENSE) for details. 
 
-+ All product and company names, trademarks, servicemarks, registered trademarks, and registered servicemarks are the property of their respective holders. Their use does not imply any affiliation with or endorsement by them. 
++ All product and company names, trademarks, servicemarks, registered trademarks, and registered servicemarks are the property of their respective holders. Their use is for information purposes and does not imply any affiliation with or endorsement by them. 
 
 + Please note - this project has **no** association with and is **not** endorsed by:
  + [Medtronic](http://www.medtronicdiabetes.com/)
