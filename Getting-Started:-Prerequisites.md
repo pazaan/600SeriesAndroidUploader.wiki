@@ -24,7 +24,8 @@ It is strongly recommended to use a *spare* CNL meter for uploading data from yo
 <br>
 Note
 + The CNL meter and the pump must have been paired / 'connected' with each other
-+ The CNL meter must have been registered with the [European CareLink website](https://carelink.minimed.eu), i.e. it must have been used for at least one successful upload of BG meter or pump data
++ The 640G must have been registered with the [European CareLink website](https://carelink.minimed.eu)
++ The CNL meter must have been registered with the European CareLink website, i.e. it must have been used for at least one successful upload of pump data
 
 ## Medtronic 640G insulin pump 
 Although the 640gAndroidUploader only reads status information via the CNL, to help ensure safety it is strongly recommended that you disable the remote bolus feature:
