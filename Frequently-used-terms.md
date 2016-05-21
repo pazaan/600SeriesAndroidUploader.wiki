@@ -1,7 +1,7 @@
 Term      |Meaning
 ----------|-----------------
 APK       |Android application package
-BG / BGL  |Blood glucose
+BG/BGL  |Blood glucose
 CGM       |Continuous Glucose Monitor
 CNL       |Contour Next Link
 FAQ       |Frequently asked questions
@@ -11,6 +11,6 @@ OTG       |"On-the-go" a USB feature which allows either device to take control 
 OS        |Operating System
 RF        |Radio Frequency
 SBC       |Single board computer
-SG / SGV  |Sensor glucose - the value derived from a CGM sensor
-URI / URL |Uniform Resource Identifier / Locator - refers to the path to a resource accessed over the internet / network
+SG/SGV    |Sensor glucose - the value derived from a CGM sensor
+URI/URL   |Uniform Resource Identifier / Locator - refers to the path to a resource accessed over the internet / network
 USB       |Universal Serial Bus
