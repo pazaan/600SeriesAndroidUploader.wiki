@@ -13,3 +13,4 @@
 ##### Support
 + [FAQ](https://github.com/pazaan/640gAndroidUploader/wiki/FAQ)
 + [Getting Support](https://github.com/pazaan/640gAndroidUploader/wiki/Support)
++ [Terms Glossary](https://github.com/pazaan/640gAndroidUploader/wiki/Frequently-used-terms)
