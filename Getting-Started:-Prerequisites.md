@@ -1,5 +1,5 @@
 # Nightscout website software
-To view BG and other data you will need to set up a working [Nightscout](https://github.com/nightscout/cgm-remote-monitor) website. 
+To view BG, SG and other data you will need to set up a working [Nightscout](https://github.com/nightscout/cgm-remote-monitor) website. 
 + *Note - If you wish to see the pump IOB in your Nightscout website, you will need to deploy the `dev` branch*
 
 If you are not familiar with Nightscout [start here](http://www.nightscout.info/).
@@ -20,16 +20,18 @@ This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL 
 + *e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)*
 
 ## Contour Next Link 2.4 BG meter  
-It is strongly recommended to use a *spare* CNL meter for uploading data from your 640G - do not use your main BG meter
-<br>
-Note
-+ The CNL meter and the pump must have been paired / 'connected' with each other
-+ The 640G must have been registered with the [European CareLink website](https://carelink.minimed.eu)
-+ The CNL meter must have been registered with the European CareLink website, i.e. it must have been used for at least one successful upload of pump data
+It is strongly recommended to use a *spare* CNL meter for uploading data from your 640G pump - do not use your main BG meter
 
 ## Medtronic 640G insulin pump 
-Although the 640gAndroidUploader only reads status information via the CNL, to help ensure safety it is strongly recommended that you disable the remote bolus feature:
- 1. Make sure that your pump and compatible CNL meter are connected
+Your usual pump
+
+# Getting ready
+
+## 640G and CNL preparation
++ The pump must have been registered with the [European CareLink website](https://carelink.minimed.eu)
++ The CNL meter and the pump must have been paired / 'connected' with each other
++ The CNL meter must have been registered with the European CareLink website, i.e. it must have been used for at least one successful upload of pump data
++ Although the 640gAndroidUploader only reads status information via the CNL, to help ensure safety it is strongly recommended that you disable the remote bolus feature:
  1. Go to the Remote Bolus screen on the 640G: Menu > Utilities > Remote Bolus  
  1. Select Remote Bolus to turn the feature off  
  1. Select Save  
