@@ -61,4 +61,4 @@ Your usual pump
 
 
 ## Android Uploader app installation
-See [Android Uploader Installation](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Android%20Uploader%20Installation)
+See [Android Uploader Installation](https://github.com/pazaan/640gAndroidUploader/wiki/Android-Uploader-Installation)
