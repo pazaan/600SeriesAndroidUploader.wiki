@@ -1,23 +1,30 @@
-# Nightscout Website Software
-To view BG, SG and other data from your pump you will need to set up a working [Nightscout](https://github.com/nightscout/cgm-remote-monitor) website. 
+# Nightscout website
+To view BG, SG and other data from your pump you will need to set up a working Nightscout website. If you are not familiar with Nightscout [start here](http://www.nightscout.info/).
 
-If you are not familiar with Nightscout [start here](http://www.nightscout.info/).
+### Setting Up Nightscout
+Below is an overview of the steps needed to set up a Nightscout website. Please consult the detailed step-by-step directions available via the links for more details.
 
-## Setting Up Nightscout
-In setting up Nightscout, you need to follow the steps below. Please consult the detailed step-by-step directions for setting up a [Nightscout site](http://www.nightscout.info/wiki/welcome/configuring-the-data-backend) for more information:
-+ Create a mlab account and database.
-+ Create a Github account and a copy of the CGM-Remote-Monitor.
-+ Create an Azure website.
-+ Configure your site’s connection strings (mlabs information).
-+ Configure the API SECRET in Azure's Application Settings (don't forget to use at least 12 upper-case characters).
-+ Configure the ENABLE variable within Azure with the following: `careportal basal rawbg cob iob cage bwp upbat sage pump`
-+ Deploy your site using the Github repository.
+#### Create mLab account and database *[detailed instructions](http://www.nightscout.info/wiki/welcome/configuring-the-data-backend)*
++ *Note - don't continue to the page about "Installing the Android App" as that will be dealt with later*
 
-*Nightscout Setup Notes*
-+ Please complete each step listed above. Once you have successfully created a Nightscout site you'll see a black site page showing time and dashes when viewing your site in a browser.
+#### Create Github account and Azure web app *[detailed instructions](http://www.nightscout.info/wiki/welcome/monitor-cgm-web)*
++ Create a Github account and fork a copy of the [Nightscout CGM-Remote-Monitor] (https://github.com/nightscout/cgm-remote-monitor) website - choosing 'dev' or 'master' branch (see notes below)
++ Create an Azure web app
+  + Under Application Settings...
+    + ... in App settings section, configure an ENABLE variable with the following: `careportal basal rawbg cob iob cage bwp upbat sage pump`
+    + ... in Connection strings section configure the following
+      + mLab information
+      + API SECRET - don't forget to use at least 12 upper-case characters
+  + Deploy your site using the Github repository
+
+
+#### Nightscout Setup Notes
++ Please complete all of the steps listed above. 
++ Once you have successfully created a Nightscout website you'll see a black web page showing time and dashes when viewing your website in a browser
 + *If you wish to see the pump IOB in your Nightscout website, you will need to deploy the `dev` branch*
-+ You do *not* need to enter the Dexcom settings.
-+ You do *not* need to enable the Medtronic Connect plugin.
++ You do *not* need to enter the Dexcom settings
++ You do *not* need to enable the Medtronic Connect plugin
+
 
 # Required Hardware
 
@@ -39,7 +46,7 @@ It is strongly recommended to use a *spare* CNL meter for uploading data from yo
 ## Medtronic 640G insulin pump 
 Your usual pump
 
-# Getting ready
+# Next steps
 
 ## 640G and CNL preparation
 1. Ensure that the batteries are in a good state of charge on all the devices
@@ -52,3 +59,7 @@ Your usual pump
  1. Go to the Remote Bolus screen on the 640G: Menu > Utilities > Remote Bolus  
  1. Select Remote Bolus to turn the feature off  
  1. Select Save  
+
+
+## Android Uploader app installation
+See [Android Uploader Installation](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Android%20Uploader%20Installation)
