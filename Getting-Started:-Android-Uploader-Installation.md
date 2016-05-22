@@ -1,4 +1,4 @@
-# Installation
+# Android Uploader Installation
 This guide will cover how to set up 640gAndroidUploader on your Android device to send CGM and pump data to your Nightscout website. 
 
 Please make sure that you have everything you need as outlined on the [prerequisites page](https://github.com/pazaan/640gAndroidUploader/wiki/Getting-Started:-Prerequisites).
