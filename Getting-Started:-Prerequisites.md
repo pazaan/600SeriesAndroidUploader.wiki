@@ -12,8 +12,9 @@ Below is an overview of the steps needed to set up a Nightscout website. For fur
   + Under Application Settings...
     + ... in App settings section, configure an ENABLE variable with the following: `careportal basal rawbg cob iob cage bwp upbat sage pump`
     + ... in Connection strings section configure the following
-      + mLab information
-      + API SECRET - don't forget to use at least 12 upper-case characters
+      + mLab information - both items
+      + API_SECRET - remember this item must be at least 12 characters long
+      + Make sure the type for all the above is 'Custom'
   + Deploy your site using the Github repository
 
 #### Nightscout Setup Notes
