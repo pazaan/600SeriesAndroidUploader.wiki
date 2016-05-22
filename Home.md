@@ -1,6 +1,8 @@
-Direct Nightscout access is now available for the Medtronic 640G in a *Beta Release* Android application! 
+<a target="blank" href="https://raw.githubusercontent.com/wiki/pazaan/640gAndroidUploader/images/Nightscout-banner.jpg"><img src="https://raw.githubusercontent.com/wiki/pazaan/640gAndroidUploader/images/Nightscout-banner.jpg"></a>
 
-This is where you'll find up-to-date information on this evolving Nightscout solution.
+#### Direct Nightscout access is now available for the Medtronic 640G in a *Beta Release* Android application! 
+
+This is where you'll find up-to-date information about this evolving Nightscout solution.
 
 # What is the 640gAndroidUploader?
 
@@ -13,3 +15,5 @@ The app communicates with your 640G insulin pump using the Contour Next Link 2.4
 
 # Documentation
 Documentation can be found on this wiki. Please see the sidebar to the right for navigation.
+
+ 
