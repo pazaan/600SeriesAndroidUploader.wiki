@@ -1,13 +1,12 @@
 # Nightscout website
 To view BG, SG and other data from your pump you will need to set up a working Nightscout website. If you are not familiar with Nightscout [start here](http://www.nightscout.info/).
 
+
 ### Setting Up Nightscout
-Below is an overview of the steps needed to set up a Nightscout website. Please consult the detailed step-by-step directions available via the links for more details.
+Below is an overview of the steps needed to set up a Nightscout website. For further details please consult the [detailed step-by-step directions](http://www.nightscout.info/wiki/welcome/configuring-the-data-backend)  
+*Note - don't continue to the page about "Installing the Android App" as that will be dealt with later*
 
-#### Create mLab account and database *[detailed instructions](http://www.nightscout.info/wiki/welcome/configuring-the-data-backend)*
-+ *Note - don't continue to the page about "Installing the Android App" as that will be dealt with later*
-
-#### Create Github account and Azure web app *[detailed instructions](http://www.nightscout.info/wiki/welcome/monitor-cgm-web)*
++ Create mLab account and database
 + Create a Github account and fork a copy of the [Nightscout CGM-Remote-Monitor] (https://github.com/nightscout/cgm-remote-monitor) website - choosing 'dev' or 'master' branch (see notes below)
 + Create an Azure web app
   + Under Application Settings...
@@ -17,9 +16,8 @@ Below is an overview of the steps needed to set up a Nightscout website. Please 
       + API SECRET - don't forget to use at least 12 upper-case characters
   + Deploy your site using the Github repository
 
-
 #### Nightscout Setup Notes
-+ Please complete all of the steps listed above. 
++ Please complete all of the steps listed above
 + Once you have successfully created a Nightscout website you'll see a black web page showing time and dashes when viewing your website in a browser
 + *If you wish to see the pump IOB in your Nightscout website, you will need to deploy the `dev` branch*
 + You do *not* need to enter the Dexcom settings
