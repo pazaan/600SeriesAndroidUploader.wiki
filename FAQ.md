@@ -29,8 +29,8 @@ Unfortunately there is sometimes misleading information about whether a particul
 
 Some Android device settings will affect this:
 + Power saving options - exclude the app
-  + Some brands have special power saving - check those settings too (e.g. Sony - Stamina mode)
-+ WiFi might also have power saving - select 'keep wifi on during sleep'
++ WiFi - select 'keep wifi on during sleep'
++ Some brands have their own power saving features - check those settings too (e.g. Sony - Stamina mode)
 
 
 ----
