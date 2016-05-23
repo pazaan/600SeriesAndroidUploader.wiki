@@ -7,7 +7,8 @@ In order to take part in the programme we ask that you please:
 + Be prepared that the application may malfunction. 
   + Have a recovery plan to deal with:
     + the uploader failing without warning
-    + incorrect data being uploaded into your Nightscout database (e.g. wrong BG values, incorrect timestamps, etc.)
+    + incorrect data being uploaded to your Nightscout database (e.g. wrong BG values, incorrect timestamps, etc.)
+    + drop-outs / gaps in the data
 
 + Agree to [post any new faults](https://github.com/pazaan/640gAndroidUploader/issues/new) that you observe, filling out the information requested
 
