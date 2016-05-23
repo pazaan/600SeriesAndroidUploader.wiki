@@ -45,3 +45,11 @@ On the 'master' branch IOB is only from manual entries.
 + If you know what this all means and are ready to deploy the 'dev' branch go to <https://nightscout.github.io/pages/test-beta/>
 
 ----
+
+#### Can I charge the CNL and the Android device at the same time?
+
+Good question. We're trying to figure that out ourselves (as USB 'Y'-cables don't work).
+
+If you've already solved this let us know!
+
+----
