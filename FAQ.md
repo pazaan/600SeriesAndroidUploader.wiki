@@ -25,6 +25,16 @@ Unfortunately there is sometimes misleading information about whether a particul
 
 ----
 
+#### Data is being uploaded to the Nightcout website but there are sometimes big gaps
+
+Some Android device settings will affect this:
++ Power saving options - exclude the app
+  + Some brands have special power saving - check those settings too (e.g. Sony - Stamina mode)
++ WiFi might also have power saving - select 'keep wifi on during sleep'
+
+
+----
+
 #### My Nightscout website shows IOB but I can't see IOB values from the pump
 
 To get IOB from the *pump* your Nightscout website needs to have been deployed from the 'dev' branch. 
