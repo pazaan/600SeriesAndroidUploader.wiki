@@ -6,9 +6,22 @@
 
 ----
 
-#### When registering the USB stick, I get a `username or password` error, even though I'm sure they're correct
+#### When registering the CNL stick, I get a `username or password` error, even though I'm sure they're correct
 
 Unfortunately, when an error occurs on the CareLink website, the server does not distinguish between a login error and an internal server error. Please make sure you can log into the [European CareLink website](https://carelink.minimed.eu) via a browser on your device before opening a new issue.
+
+----
+
+#### After registering the CNL I don't get a username/password error, but there are no "Registered Devices" in the list either
+
+This occurs when the CNL USB stick has not been detected by the Android device
++ Quit the app and unplug and re-plug the CNL. You should see a pop-up asking to give the app access to the USB (check the "remember" flag)
++ Launch the app and press "Get Now". You should get a message that you can't use the USB stick without registering it
++ After registering you should see a "Serial Number: xxxxxxx" under "Registered Devices" with a cross next to it
+
+If this still doesn't work, there might be a problem with your USB cable (can you swap it?), or your device may not support USB OTG. Try the USB OTG troubleshooter on the [Prerequisites page](https://github.com/pazaan/640gAndroidUploader/wiki/Prerequisites)
+
+Unfortunately there is sometimes misleading information about whether a particular Android device supports USB OTG, and there have been cases where different versions of Android on the same device give different results.
 
 ----
 
