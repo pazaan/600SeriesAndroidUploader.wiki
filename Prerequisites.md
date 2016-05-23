@@ -32,7 +32,7 @@ Below is an overview of the steps needed to set up a Nightscout website. For fur
 This must have the following minimum features
 + Android 4.0.3 or above 
 + USB OTG (On-The-Go) capability   
-  + *Note - this is **essential** and is sometimes difficult information to track down*
+  + *Note - this is essential and is sometimes difficult information to track down*
   + If you want to check whether a device you already own supports USB OTG you can try this app
     + [OTG Troubleshooter](https://play.google.com/store/apps/details?id=com.homesoft.otgtroubshooter)
 
