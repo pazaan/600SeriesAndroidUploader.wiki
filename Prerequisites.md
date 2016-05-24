@@ -40,7 +40,9 @@ This must have the following minimum features
 
 ## USB OTG cable
 This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.
-+ *e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)*
+  + *e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)*
+<a target="blank" href="https://raw.githubusercontent.com/wiki/pazaan/640gAndroidUploader/images/USB-OTG.jpg"><img src="https://raw.githubusercontent.com/wiki/pazaan/640gAndroidUploader/images/USB-OTG.jpg" width="400"></a>
+
 
 ## Contour Next Link 2.4 BG meter  
 It is strongly recommended to use a *spare* CNL meter for uploading data from your 640G pump - do not use your main BG meter
