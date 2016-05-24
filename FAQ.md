@@ -12,7 +12,7 @@ Unfortunately, when an error occurs on the CareLink website, the server does not
 
 ----
 
-#### After registering the CNL I don't get a username/password error, but there are no "Registered Devices" in the list either
+#### After registering the CNL I don't get a username/password error, but there are no `Registered Devices` in the list either
 
 This occurs when the CNL USB stick has not been detected by the Android device
 + Quit the app and unplug and re-plug the CNL. You should see a pop-up asking to give the app access to the USB (check the "remember" flag)
@@ -25,13 +25,20 @@ Unfortunately there is sometimes misleading information about whether a particul
 
 ----
 
+#### When I click `Get now` the status shows `Connecting to Contour Next Link` , then `Connected...` but then it says `Timeout communicating with Contour Next Link`
+
+It's essential that the CNL has been used to upload pump data to the CareLink website.
+
+Check that you have followed *all* the steps in [640G and CNL preparation](https://github.com/pazaan/640gAndroidUploader/wiki/Prerequisites)
+
+----
+
 #### Data is being uploaded to the Nightcout website but there are sometimes big gaps
 
 Some Android device settings will affect this:
 + Power saving options - exclude the app
 + WiFi - select 'keep wifi on during sleep'
 + Some brands have their own power saving features - check those settings too (e.g. Sony - Stamina mode)
-
 
 ----
 
