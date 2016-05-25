@@ -10,7 +10,7 @@ Android devices (with OS versions) that have been confirmed to work with the upl
 + Sony Xperia SP (4.3)
 + Sony Z3 Compact (5.1)
 
-*Please [tell us about other](Support) phones/devices you have used successfully*
+*Please [tell us about](Support) other phones/devices you have used successfully*
 
 <br>
 
