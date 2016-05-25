@@ -2,14 +2,13 @@ Android devices (with OS versions) that have been confirmed to work with the upl
 
 + Asus Z010D (5.0)
 + Motorola Moto G 2nd generation (6.0)
-+ Samsung Galaxy Ace 4 Neo (4.41)
++ Samsung Galaxy Ace 4 Neo (4.4)
 + Samsung Galaxy S5 (5.0)
 + Samsung Galaxy S4 GT-I9505 (5.0)
 + Samsung Galaxy S3 GT-I9305 (4.4)
-+ Samsung J1 Ace (4.4)
++ Samsung J1 Ace (4.4) *- note "J1" does not have OTG*
++ Sony Xperia SP (4.3)
 + Sony Z3 Compact (5.1)
-
-
 
 *Please [tell us about other](Support) phones/devices you have used successfully*
 
