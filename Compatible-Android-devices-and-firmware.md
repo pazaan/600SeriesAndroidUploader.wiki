@@ -1,6 +1,7 @@
 Android devices (with OS versions) that have been confirmed to work with the uploader:
 
 + Asus Z010D (5.0)
++ Google Nexus 5 (6.0)
 + Motorola Moto G 2nd generation (6.0)
 + Samsung Galaxy Ace 4 Neo (4.4)
 + Samsung Galaxy S5 (5.0)
@@ -9,6 +10,7 @@ Android devices (with OS versions) that have been confirmed to work with the upl
 + Samsung J1 Ace (4.4) *- note "J1" does not have OTG*
 + Sony Xperia SP (4.3)
 + Sony Z3 Compact (5.1)
+
 
 *Please [tell us about](Support) other phones/devices you have used successfully*
 
