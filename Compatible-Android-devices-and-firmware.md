@@ -8,6 +8,7 @@ Android devices (with OS versions) that have been confirmed to work with the upl
 + Samsung Galaxy S4 GT-I9505 (5.0)
 + Samsung Galaxy S3 GT-I9305 (4.4)
 + Samsung J1 Ace (4.4) *- note "J1" does not have OTG*
++ Sony Xperia Go (4.1)
 + Sony Xperia SP (4.3)
 + Sony Z3 Compact (5.1)
 
