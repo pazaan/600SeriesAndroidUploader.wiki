@@ -27,7 +27,7 @@ Unfortunately there is sometimes misleading information about whether a particul
 
 #### When I click `Get now` the status shows `Connecting to Contour Next Link` , then `Connected...` but then it says `Timeout communicating with Contour Next Link`
 
-It's essential that the CNL has been used to upload pump data to the CareLink website.
+It's essential that the CNL has been used to upload pump data to the CareLink website. This may catch you out if you have been swapping CNLs.
 
 Check that you have followed *all* the steps in [640G and CNL preparation](https://github.com/pazaan/640gAndroidUploader/wiki/Prerequisites)
 
