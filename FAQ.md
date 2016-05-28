@@ -55,22 +55,12 @@ On the 'master' branch IOB is only from manual entries.
 
 #### Can I charge the CNL and the Android device at the same time?
 
-Yes - using adaptors like this one [Micro USB OTG Adapter with power input](http://www.ebay.co.uk/itm/231943187703?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)
+Good question. We're trying to figure that out ourselves (as USB 'Y'-cables don't work).
 
-<a target="blank" href="https://raw.githubusercontent.com/wiki/pazaan/640gAndroidUploader/images/CNL-charging-demo.jpg"><img src="https://raw.githubusercontent.com/wiki/pazaan/640gAndroidUploader/images/CNL-charging-demo.jpg" width="200"></a>
-
-+ The adaptor takes external voltage from a charger via a micro USB socket, connects to the Android device via a micro USB plug, and to the CNL via a USB socket
-  + Note the charger output power needs to be enough for both your device and the CNL (the standard charger for the CNL is rated 500mA / 0.5A, so add that figure to the rating on your device's charger to give the rating you need)
-  + If the power output of the charger is not sufficient the CNL may not charge at all, or may charge over an extended period in "low power charging" mode
-
-+ The USB adaptors come in left-handed and right-handed versions, so before you order
-  + Carefully check the orientation of the adaptor with respect to the CNL and your chosen device
-  + Check the positioning of the USB socket on your device - you might need an extension cable if it is too close to allow the CNL to connect
-
-Finally
-+ Note - many USB 'Y'-cables don't work, but if you find (or make) one that does please let us know.
+If you've already solved this let us know!
 
 ----
+
 
 #### Where can I get a spare Contour Next Link 2.4 ?
 
