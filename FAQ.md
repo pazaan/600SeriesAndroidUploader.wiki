@@ -60,3 +60,11 @@ Good question. We're trying to figure that out ourselves (as USB 'Y'-cables don'
 If you've already solved this let us know!
 
 ----
+
+#### Where can I get a spare Contour Next Link 2.4 from?
+
+Unfortunately these are in short supply in some countries (e.g. UK as of May 2016).
+
+Note! If you are thinking of buying from another country, units of BG measurement - mg/dL and mmol/L - vary in use between different countries. These *must* match between the pump and the CNL 2.4, otherwise the devices will not connect with each other, and therefore will not work with the uploader.
+
+----
