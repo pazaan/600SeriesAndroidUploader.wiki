@@ -57,7 +57,7 @@ On the 'master' branch IOB is only from manual entries.
 
 Yes - using adaptors like this one [Micro USB OTG Adapter with power input](http://www.ebay.co.uk/itm/231943187703?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)
 
-###### *image to follow*
+<a target="blank" href="https://raw.githubusercontent.com/wiki/pazaan/640gAndroidUploader/images/CNL-charging-demo.jpg"><img src="https://raw.githubusercontent.com/wiki/pazaan/640gAndroidUploader/images/CNL-charging-demo.jpg" width="200"></a>
 
 + The adaptor takes external voltage from a charger via a micro USB socket, connects to the Android device via a micro USB plug, and to the CNL via a USB socket
   + Note the charger output power needs to be enough for both your device and the CNL (the standard charger for the CNL is rated 500mA / 0.5A, so add that figure to the rating on your device's charger to give the rating you need)
