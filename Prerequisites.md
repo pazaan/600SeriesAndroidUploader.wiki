@@ -33,7 +33,8 @@ This must have the following minimum features
 + Android 4.0.3 or above 
 + USB OTG (On-The-Go) capability   
   + *Note - this is essential and is sometimes difficult information to track down*
-  + If you want to check whether a device you already own supports USB OTG you can try this app
+  + If you want to check whether a device you already own supports USB OTG you can try these apps
+    + [Easy OTG Checker](https://play.google.com/store/apps/details?id=com.kjarvel.easyotgchecker)
     + [OTG Troubleshooter](https://play.google.com/store/apps/details?id=com.homesoft.otgtroubshooter)
 
 ###### See this list of user tested [Compatible Android devices and firmware](Compatible Android devices and firmware)
