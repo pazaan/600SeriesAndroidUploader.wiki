@@ -21,7 +21,7 @@ This occurs when the CNL USB stick has not been detected by the Android device
 
 If this still doesn't work, there might be a problem with your USB cable (can you swap it?), or your device may not support USB OTG. Try the USB OTG troubleshooter on the [Prerequisites page](https://github.com/pazaan/640gAndroidUploader/wiki/Prerequisites)
 
-Unfortunately there is sometimes misleading information about whether a particular Android device supports USB OTG, and there have been cases where different versions of Android on the same device gave different results. 
+Unfortunately there is sometimes misleading information about whether a particular Android device supports USB OTG, and there have been cases where different versions of Android on the same device have given different results. 
 
 Please carefully research before updating your Android version as updates cannot usually be reversed.
 
@@ -35,29 +35,32 @@ Check that you have followed *all* the steps in [640G and CNL preparation](https
 
 ----
 
-#### Data is being uploaded to the Nightcout website but there are sometimes big gaps
+#### There are gaps in the data being uploaded to the Nightcout website / 
+#### The app says `Internet connection error` even though there is internet
 
-In order to upload your pump data to Nightscout, your Android phone must retain a data connection, with using its mobile data connection (3G or 4G) or over Wi-Fi. Some Android devices may be (pre-)set with various strategies to save power and extend battery life, for example when it detects the device is not in use or it thinks no background data is required. On the majority of Android devices, the default settings will not interfere with data transfer to Nightscout. However, if you’re having problems getting data reliably up to your Nightscout site, please read on.
+In order to upload your pump data to Nightscout, your Android device must maintain an internet data connection - either using mobile data (3G or 4G) or over Wi-Fi. Some Android devices may be (pre-)set with various strategies to save power and extend battery life, for example when it detects the device is not in use or thinks no background data is required. 
+On the majority of Android devices, the default settings will not interfere with data transfer to Nightscout. However, if you’re having problems getting data reliably up to your Nightscout site, please read on.
 
 **Check Wi-Fi Settings**
+
 If you’re using Wi-Fi connectivity, for example whilst at home or at school please check your Advanced Wi-Fi Settings:
-+ Bring up the app menu on your device and select `Settings`; Select `WiFi`
-+ Select further options by selecting (...) in the top right, bringing up the `Advanced Wi-Fi Settings`
++ Bring up the device `Settings` menu, and select `WiFi`
++ Select further options (e.g by selecting `...` in the toolbar, or via settings key) and select `Advanced`
 + Ensure `Keep Wi-Fi on during sleep` is set to `Always`
 
-
 **Check Power Saving Settings**
-From the Settings menu, scroll down until you see `Power Management`
-+ Review the Power Management settings – ideally all options should all be `Off`
-+ However, you may have to turn on some Power Management options to prevent other applications and services (e.g. location services) from draining the battery. If this is the case, please review the options set
++ From the device `Settings` menu, scroll down until you see `Power Management`
++ Review the Power Management settings – ideally all options should be `Off`
++ However, you may have to turn on some Power Management options to prevent other applications and services (e.g. location services) from draining the battery. If this is the case, please review the options set.
 + In order to maintain the flow of data to Nightscout, either
-- Make sure that `Mobile Data` and / or `Wi-Fi` is _not_ selected to ensure it can still be accessed by the 640g Uploader
-- Or _exclude_ the 640g Uploader app from the Power Saving Setting
+  + Make sure that `Mobile Data` and / or `Wi-Fi` is _not_ selected to ensure it can still be accessed by the 640g Uploader
+  + Or _exclude_ the 640g Uploader app from the Power Saving Setting
 
-**Force Connectivity**
+**Force connectivity via another App**
+
 If you’ve changed / checked the above and your Nightscout connection still appears to go to sleep after a few minutes of use, some users have found that using a 3rd Party app to keep the Wi-Fi connection alive and connected to the internet has been successful.
 
-A large number of possible applications are available in the [Google Play Store] (https://play.google.com/store/apps). We do not recommend any in particular but [Wi-Fi Keep Alive] (https://play.google.com/store/apps/details?id=com.shantz.wifikeepalive) and [WiFi Keep Alive] (https://play.google.com/store/apps/details?id=com.roy.wifimonitor) have been used successfully by some users. As with any app, please carefully review the app permissions required before installing. In all cases, the app should be set to maintain Wi-Fi connectivity at all times.
+A large number of possible applications are available in the [Google Play Store] (https://play.google.com/store/apps). We do not recommend any in particular but [Wi-Fi Keep Alive] (https://play.google.com/store/apps/details?id=com.shantz.wifikeepalive) and [WIFI KeepAlive] (https://play.google.com/store/apps/details?id=com.roy.wifimonitor) have been used successfully by some users. As with any app, please carefully review the app permissions required before installing. In all cases, the app should be set to maintain Wi-Fi connectivity at all times.
 
 _Note: Depending on your version of Android, your menus and precise options will be slightly different, but the general functionality described should be there in all supported versions._
 
@@ -85,7 +88,7 @@ If you've already solved this let us know!
 
 #### Where can I get a spare Contour Next Link 2.4 ?
 
-Unfortunately these are in very short supply in some countries (e.g. UK as of May 2016).
+Unfortunately these are in very short supply in some countries *(e.g. UK as of May 2016)*
 
 Note! 
 If you are thinking of buying from another country, units of BG measurement - mg/dL and mmol/L - vary in use between different countries
