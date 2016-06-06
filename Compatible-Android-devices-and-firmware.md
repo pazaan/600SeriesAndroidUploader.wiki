@@ -4,7 +4,7 @@ Android devices (with OS versions) that have been confirmed to work with the upl
 + Google Nexus 5 (6.0)
 + Motorola Moto G 1st generation (5.1)
 + Motorola Moto G 2nd generation (6.0, 5.0)
-+ Samsung Galaxy Ace 4 Neo (4.4)
++ Motorola Moto G 3rd generation (6.0)
 + Samsung Galaxy S5 (5.0)
 + Samsung Galaxy S4 GT-I9505 (5.0)
 + Samsung Galaxy S3 GT-I9305 (4.4)
@@ -12,6 +12,7 @@ Android devices (with OS versions) that have been confirmed to work with the upl
 + Sony Xperia Go (4.1)
 + Sony Xperia SP (4.3)
 + Sony Z3 Compact (5.1)
++ Sony Z5 Compact (5.1 TBC)
 
 
 *Please [tell us about](Support) other phones/devices you have used successfully*
