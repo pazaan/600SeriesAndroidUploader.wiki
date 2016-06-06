@@ -2,6 +2,7 @@ Android devices (with OS versions) that have been confirmed to work with the upl
 
 + Asus Z010D (5.0)
 + Google Nexus 5 (6.0)
++ Motorola Moto G 1st generation (5.1)
 + Motorola Moto G 2nd generation (6.0, 5.0)
 + Samsung Galaxy Ace 4 Neo (4.4)
 + Samsung Galaxy S5 (5.0)
