@@ -15,7 +15,7 @@ Android devices (with OS versions) that have been confirmed to work with the upl
 + Sony Xperia Go (4.1)
 + Sony Xperia SP (4.3)
 + Sony Z3 Compact (5.1)
-+ Sony Z5 Compact (5.1 TBC)
++ Sony Z5 Compact (5.1)
 
 
 *Please [tell us about](Support) other phones/devices you have used successfully*
