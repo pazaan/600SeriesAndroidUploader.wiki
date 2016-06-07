@@ -1,4 +1,16 @@
-Android devices (with OS versions) that have been confirmed to work with the uploader:
+#### Compatible Android devices must have the following minimum features
+
++ Android 4.0.3 or above 
++ USB OTG (On-The-Go) capability   
+  + **Note - USB OTG is an essential hardware-dependent feature** and is often difficult information to track down
+  + If you want to check whether a device you already own supports USB OTG, you can try these apps - though we cannot guarantee their results
+    + [Easy OTG Checker](https://play.google.com/store/apps/details?id=com.kjarvel.easyotgchecker)
+    + [OTG Troubleshooter](https://play.google.com/store/apps/details?id=com.homesoft.otgtroubshooter)
+  + Better still, and especially if you are considering buying a new device, you are advised to test the device with the CNL and the app before purchase. 
+  + Note that connecting the CNL and seeing it power up is not sufficient, you need to ensure that it also transfers data to the uploader app successfully.
+
+
+#### Android devices (with OS versions) that have been *confirmed* to work with the uploader:
 
 + Asus Z010D (5.0)
 + Huawei P7 P7-L10 (4.4)
@@ -35,4 +47,3 @@ Lollipop | 5.0, 5.1
 KitKat | 4.4
 Jelly Bean |4.1, 4.2, 4.3
 Ice Cream Sandwich | 4.0    
-*Note - 4.0.3 minimum version required*
