@@ -6,11 +6,11 @@
   + If you want to check whether a device you already own supports USB OTG, you can try these apps - though we cannot guarantee their results
     + [Easy OTG Checker](https://play.google.com/store/apps/details?id=com.kjarvel.easyotgchecker)
     + [OTG Troubleshooter](https://play.google.com/store/apps/details?id=com.homesoft.otgtroubshooter)
-  + Better still, and especially if you are considering buying a new device, you are advised to test the device with the CNL and the app before purchase. 
+  + Better still, and especially if you are considering buying a new device, you are advised to test the device with the CNL and the app (i.e. if possible before purchase). 
   + Note that connecting the CNL and seeing it power up is not sufficient, you need to ensure that it also transfers data to the uploader app successfully.
 
 
-#### Android devices (with OS versions) that have been *confirmed* to work with the uploader:
+#### Android devices (with OS versions) that have been *confirmed* to work with the uploader
 
 + Asus Z010D (5.0)
 + Huawei P7 P7-L10 (4.4)
@@ -36,6 +36,7 @@
 + ZTE T630 (5.1)
 
 
+<br/>
 *Please [tell us about](Support) other phones/devices you have used successfully*
 
 <br>
