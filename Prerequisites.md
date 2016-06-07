@@ -29,16 +29,7 @@ Below is an overview of the steps needed to set up a Nightscout website. For fur
 # Required Hardware
 
 ## Android device
-This must have the following minimum features
-+ Android 4.0.3 or above 
-+ USB OTG (On-The-Go) capability   
-  + *Note - this is an essential hardware-dependent feature, and is often difficult information to track down*
-  + If you want to check whether a device you already own supports USB OTG you can try these apps - though we cannot guarantee their results
-    + [Easy OTG Checker](https://play.google.com/store/apps/details?id=com.kjarvel.easyotgchecker)
-    + [OTG Troubleshooter](https://play.google.com/store/apps/details?id=com.homesoft.otgtroubshooter)
-  + If you are considering buying a new device, then you are advised to test the device with the CNL and the app before purchase
-
-+ ###### See this list of user tested [Compatible Android devices and firmware](Compatible Android devices and firmware)
+See this [info about minimum Android features and compatible devices](https://github.com/pazaan/640gAndroidUploader/wiki/Compatible-Android-devices-and-firmware)
 
 ## USB OTG cable
 This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.
