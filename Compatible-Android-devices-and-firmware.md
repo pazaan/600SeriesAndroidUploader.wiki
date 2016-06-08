@@ -11,10 +11,12 @@
 
 
 #### Android devices (with OS versions) that have been *confirmed* to work with the uploader
+Phones, tablets, etc.
 
 + Asus Z010D (5.0)
 + Huawei P7 P7-L10 (4.4)
 + Google Nexus 5 (6.0)
++ Lenovo A3500-FL (4.2)
 + Motorola Moto G 1st generation (5.1)
 + Motorola Moto G 2nd generation (6.0, 5.0)
 + Motorola Moto G 3rd generation (6.0)
