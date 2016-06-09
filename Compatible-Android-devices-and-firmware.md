@@ -27,7 +27,7 @@ Phones, tablets, etc.
 + Samsung Galaxy S4 GT-I9505 (5.0)
 + Samsung Galaxy S5 (5.0)
 + Samsung Galaxy S6 (6.0)
-+ Samsung J1 Ace Neo (tbc)
++ Samsung J1 Ace Neo (5.1)
 + Samsung J1 Ace (4.4) *- note "J1" does not have OTG*
 + Samsung J5 (5.1)
 + Sony Xperia AcroS (4.1)
