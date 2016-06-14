@@ -14,6 +14,7 @@
 Phones, tablets, etc.
 
 + Asus Z010D (5.0)
++ Blackberry Priv (6.0)
 + Huawei P7 P7-L10 (4.4)
 + Google Nexus 5 (6.0)
 + Lenovo A3500-FL (4.2)
