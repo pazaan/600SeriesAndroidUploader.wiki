@@ -27,6 +27,7 @@ Phones, tablets, etc.
 + Samsung Galaxy S3 GT-I9300 (4.3)
 + Samsung Galaxy S3 GT-I9305 (4.4)
 + Samsung Galaxy S4 GT-I9505 (5.0)
++ Samsung Galaxy S4 Active (4.4)
 + Samsung Galaxy S5 (5.0)
 + Samsung Galaxy S6 (6.0)
 + Samsung J1 Ace Neo (5.1)
@@ -36,8 +37,8 @@ Phones, tablets, etc.
 + Sony Xperia Active (4.1)
 + Sony Xperia Go (4.1)
 + Sony Xperia SP (4.3)
-+ Sony Z3 Compact (5.1, 6.0)
-+ Sony Z5 Compact (5.1)
++ Sony Xperia Z3 Compact (5.1, 6.0)
++ Sony Xperia Z5 Compact (5.1)
 + ZTE T630 (5.1)
 
 
