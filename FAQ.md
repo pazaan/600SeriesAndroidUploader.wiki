@@ -43,6 +43,14 @@ Check that you have followed *all* the steps in [640G and CNL preparation](https
 
 ----
 
+#### Sometimes the CNL shows `E86 Software error`
+
+This is due to a communications error between the Android device and the CNL - either due to a poor USB OTG connection, or possibly due to a bug in the uploader.
+
+Check your USB OTG cable (can you swap it?), and also check the USB socket in the Android device (is the connection loose?). Restart the uploader app, and turn the CNL off and back on again.
+
+----
+
 #### There are gaps in the data being uploaded to the Nightcout website / 
 #### The app says `Internet connection error` even though there is internet
 
