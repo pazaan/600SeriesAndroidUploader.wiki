@@ -93,11 +93,15 @@ On the 'master' branch IOB is only from manual entries.
 
 ----
 
-#### Can I charge the CNL and the Android device at the same time?
+#### Can I charge the CNL and the Android device at the same time, with the uploader working too?
 
-Good question. We're trying to figure that out ourselves (as USB 'Y'-cables don't work).
+Good question! Unfortunately this is something that seems to vary between different Android devices, and also between different USB 'Y'-cables / adaptors. 
 
-If you've already solved this let us know!
+For example, some people report being able to charge CNL and Android device *and* have the uploader working at the same time (Samsung S4), others report that although both CNL and device could be charged the uploader did not work (Moto G 2nd Gen).
+
+With the current level of knowledge (rather small) we would advise posting a question on the Facebook support group.
+
+If you've solved this for your Android device please let us know!
 
 ----
 
