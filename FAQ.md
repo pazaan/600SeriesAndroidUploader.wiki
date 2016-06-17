@@ -111,8 +111,8 @@ If you've solved this for your Android device please let us know!
 Unfortunately these are in very short supply in some countries *(e.g. UK as of May 2016)*
 
 Note! 
-If you are thinking of buying from another country, units of BG measurement - mg/dL and mmol/L - vary in use between different countries
+If you are thinking of buying from another country, please be aware that units of BG measurement - mg/dL and mmol/L - vary in use between different countries
 + These *must* match between the pump and the CNL 2.4, otherwise the devices will not connect with each other and therefore will not work with the uploader
-+ This *cannot* be changed on the CNL 2.4 by the user as the setting is "preset and locked" according to the manual, and does not appear in any menus - not even the PIN locked Customer Service sub-menu (we've checked)
++ This *cannot* be changed on the CNL 2.4 by the user, as the setting is "preset and locked" according to the manual, and does not appear in any menus - not even the PIN locked Customer Service sub-menu (we've checked)
 
 ----
