@@ -12,7 +12,11 @@
 
 #### When registering the CNL stick, I get a `username or password` error, even though I'm sure they're correct
 
-Unfortunately, when an error occurs on the CareLink website, the server does not distinguish between a login error and an internal server error. Please make sure you can log into the [European CareLink website](https://carelink.minimed.eu) via a browser on your device before reporting a new issue.
+Unfortunately, when an error occurs on the CareLink website, the server does not distinguish between a login error and an internal server error. 
+
+Also this error has been seen when a new CNL stick is being used, i.e. one that either has not been paired with the pump, or has not been used for an upload to the CareLink website. Check that you have followed *all* the steps in [640G and CNL preparation](https://github.com/pazaan/640gAndroidUploader/wiki/Prerequisites)
+
+If the problem persists, please make sure you can log into the [European CareLink website](https://carelink.minimed.eu) via a browser on your device before reporting a new issue.
 
 ----
 
