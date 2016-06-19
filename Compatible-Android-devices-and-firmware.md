@@ -17,6 +17,7 @@ Phones, tablets, etc.
 + Blackberry Priv (6.0)
 + Huawei P7 P7-L10 (4.4)
 + Google Nexus 5 (6.0)
++ Google Nexus 5x (6.0)
 + Lenovo A3500-FL (4.2)
 + Motorola Moto G 1st generation (5.1)
 + Motorola Moto G 2nd generation (6.0, 5.0)
@@ -33,6 +34,7 @@ Phones, tablets, etc.
 + Samsung J1 Ace Neo (5.1)
 + Samsung J1 Ace (4.4) *- note "J1" does not have OTG*
 + Samsung J5 (5.1)
++ Sony Ericsson Live with Walkman WT19i (4.0)
 + Sony Xperia AcroS (4.1)
 + Sony Xperia Active (4.1)
 + Sony Xperia Go (4.1)
