@@ -15,6 +15,7 @@ Phones, tablets, etc.
 
 + Asus Z010D (5.0)
 + Blackberry Priv (6.0)
++ Hipstreet Flare 3 (4.4)
 + Huawei P7 P7-L10 (4.4)
 + Google Nexus 5 (6.0)
 + Google Nexus 5x (6.0)
