@@ -21,7 +21,7 @@ Please make sure that you have everything you need as outlined on the [prerequis
  *Note - depending on your Android device, 'Preferences' may be accessed either via an on-screen button (e.g. three dots in the action bar at the top of the screen, or elsewhere) or your device may have a physical button – usually the same button as settings*
   1. Select the BG units you want to use - mg/dl or mmol/l
   1. Set the `REST API Upload` option to `on` 
-  1. For release 0.2.x
+  1. For release 0.2.x and above
     1. Set the `Nightscout URL` to `https://your.nightscout.site/'
     1. Set the `API Secret ` to the same setting as used in your Nightscout website
   1. For release 0.1.x
