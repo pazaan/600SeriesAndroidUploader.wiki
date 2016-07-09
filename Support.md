@@ -13,7 +13,7 @@ Thanks for waiting patiently
 + David Wright (@wright-david)  
 + Tom Collins (@Bal00)
 + Johan Larsson (@FetBurgas)
-+ Pablo Ńczyk
++ Paweł Babańczyk (@githubadas) / FB: Pablo Ńczyk
 
 *We would also like to acknowledge our own support team - our families*
 [//]: # (and probably in the near future some very keen Poles)
