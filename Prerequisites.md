@@ -51,7 +51,7 @@ Your usual pump
   + *Glucose readings with timestamps from the future will cause problems for your Nightscout website!*
 1. The pump must have been registered with the [European CareLink website](https://carelink.minimed.eu)
 1. The CNL meter and the pump must have been paired / 'connected' with each other
-1. The CNL meter must also have been registered with the European CareLink website, i.e. it must have been used for at least one successful upload of *pump* data (Upload > Select Device = MiniMed pump)
+1. The CNL meter must also have been registered with the European CareLink website, i.e. it must have been used for at least one successful upload of *pump* data from your *current* pump (Upload > Select Device = MiniMed pump)
 1. Although the 640gAndroidUploader only reads status information via the CNL, to help ensure safety it is strongly recommended that you disable the remote bolus feature:
  1. Go to the Remote Bolus screen on the 640G: Menu > Utilities > Remote Bolus  
  1. Select Remote Bolus to turn the feature off  
