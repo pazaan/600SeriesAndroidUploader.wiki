@@ -37,9 +37,13 @@ Please carefully research before updating your Android version as updates cannot
 
 #### When I click `Get now` the status shows `Connecting to Contour Next Link` , then `Connected...` but then it says `Timeout communicating with Contour Next Link`
 
-It's essential that the CNL has been used to upload pump data to the CareLink website. This may catch you out if you have been swapping CNLs.
+It's essential that the CNL has been used to upload pump data to the CareLink website. 
+This may catch you out if you have been swapping CNLs.
 
-Check that you have followed *all* the steps in [640G and CNL preparation](https://github.com/pazaan/640gAndroidUploader/wiki/Prerequisites)
+It's also essential that the current pump was the last pump used to upload data to the CareLink website.
+This may catch you out if you have received a replacement pump.
+
+Please check that you have followed *all* the steps in [640G and CNL preparation](https://github.com/pazaan/640gAndroidUploader/wiki/Prerequisites)
 
 ----
 
