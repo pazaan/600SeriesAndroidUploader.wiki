@@ -80,7 +80,7 @@ If you’re using Wi-Fi connectivity, for example whilst at home or at school pl
 
 If you’ve changed / checked the above and your Nightscout connection still appears to go to sleep after a few minutes of use, some users have found that using a 3rd Party app to keep the Wi-Fi connection alive and connected to the internet has been successful.
 
-A large number of possible applications are available in the [Google Play Store] (https://play.google.com/store/apps). We do not recommend any in particular but [Wi-Fi Keep Alive] (https://play.google.com/store/apps/details?id=com.shantz.wifikeepalive) and [WIFI KeepAlive] (https://play.google.com/store/apps/details?id=com.roy.wifimonitor) have been used successfully by some users. As with any app, please carefully review the app permissions required before installing. In all cases, the app should be set to maintain Wi-Fi connectivity at all times.
+A large number of possible applications are available in the [Google Play Store] (https://play.google.com/store/apps). We do not recommend any in particular but [AutoSync 2] (https://play.google.com/store/apps/details?id=com.smallmachine.autosync2), [Wi-Fi Keep Alive] (https://play.google.com/store/apps/details?id=com.shantz.wifikeepalive) and [WIFI KeepAlive] (https://play.google.com/store/apps/details?id=com.roy.wifimonitor) have been used successfully by some users. As with any app, please carefully review the app permissions required before installing. In all cases, the app should be set to maintain Wi-Fi connectivity at all times.
 
 _Note: Depending on your version of Android, your menus and precise options will be slightly different, but the general functionality described should be there in all supported versions._
 
