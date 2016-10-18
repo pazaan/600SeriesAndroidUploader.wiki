@@ -19,6 +19,7 @@ Phones, tablets, etc.
 + Huawei P7 P7-L10 (4.4)
 + Google Nexus 5 (6.0)
 + Google Nexus 5x (6.0)
++ Google Nexus 6p (6.0)
 + Lenovo A3500-FL (4.2)
 + Motorola Moto G 1st generation (5.1)
 + Motorola Moto G 2nd generation (6.0, 5.0)
