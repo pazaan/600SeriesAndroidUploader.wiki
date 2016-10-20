@@ -11,7 +11,7 @@ Below is an overview of the steps needed to set up a Nightscout website. For fur
 + Create an Azure web app
   + Double check that you have selected the *free* pricing tier
   + Under Application Settings...
-    + ... in App settings section, on a new line into the 'Key' box add "ENABLE" and in the 'Value' box "careportal basal rawbg cob iob cage bwp upbat sage pump"  (don't include the "")
+    + ... in App settings section, on a new line into the 'Key' box add "ENABLE" and in the 'Value' box add "careportal basal rawbg cob iob cage bwp upbat sage pump"  (don't include the "")
     + ... in App settings section, on a new line into the 'Key' box add "AUTH_DEFAULT_ROLES" and in the 'Value' box add "readable devicestatus-upload" (don't include the "") 
     + ... in Connection strings section configure the following
       + mLab information - both items
