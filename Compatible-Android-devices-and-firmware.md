@@ -40,6 +40,7 @@ Phones, tablets, etc.
 + Sony Ericsson Live with Walkman WT19i (4.0)
 + Sony Xperia AcroS (4.1)
 + Sony Xperia Active (4.1)
++ Sony Xperia E3 (4.4)
 + Sony Xperia Go (4.0, 4.1)
 + Sony Xperia SP (4.3)
 + Sony Xperia U (4.0)
