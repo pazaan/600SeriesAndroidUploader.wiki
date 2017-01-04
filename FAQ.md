@@ -10,6 +10,11 @@
 
 ----
 
+#### If I am transferring from the Veo to the 630/640/670g do I need to set up a new Azure website etc.?
+No you just need to change your upload method - using the Contour Next Link 2.4 as the means to talk with the pump, and changing the uploader app. on your Android device to the 640gAndroidUploader
+
+----
+
 #### When registering the CNL stick, I get a `username or password` error, even though I'm sure they're correct
 
 Unfortunately, when an error occurs on the CareLink website, the server does not distinguish between a login error and an internal server error. 
