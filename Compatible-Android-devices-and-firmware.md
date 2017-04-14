@@ -49,10 +49,7 @@ Phones, tablets, etc.
 + ZTE T630 (5.1)
 
 
-<br/>
-*Please [tell us about](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Support) other phones/devices you have used successfully*
-
-<br>
+*Please [tell us about](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Support) other phones/devices you have used successfully*  
 
 Android OS name |Versions
 ----------------|--------
