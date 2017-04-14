@@ -2,7 +2,7 @@
 
 ----
 
-#### [Frequently used terms](https://github.com/pazaan/640gAndroidUploader/wiki/Frequently-used-terms)
+#### [Frequently used terms](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Frequently-used-terms)
 
 ----
 
@@ -10,8 +10,8 @@
 
 ----
 
-#### If I am transferring from the Veo to the 630/640/670g do I need to set up a new Azure website etc.?
-No you just need to change your upload method - using the Contour Next Link 2.4 as the means to talk with the pump, and changing the uploader app. on your Android device to the 640gAndroidUploader
+#### If I am transferring from the Veo to the 620G/630G/640G/670G do I need to set up a new Azure website etc.?
+No you just need to change your upload method - using the Contour Next Link 2.4 as the means to talk with the pump, and changing the uploader app. on your Android device to the 600SeriesAndroidUploader
 
 ----
 
@@ -19,7 +19,7 @@ No you just need to change your upload method - using the Contour Next Link 2.4 
 
 Unfortunately, when an error occurs on the CareLink website, the server does not distinguish between a login error and an internal server error. 
 
-Also this error has been seen when a new CNL stick is being used, i.e. one that either has not been paired with the pump, or has not been used for an upload to the CareLink website. Check that you have followed *all* the steps in [640G and CNL preparation](https://github.com/pazaan/640gAndroidUploader/wiki/Prerequisites)
+Also this error has been seen when a new CNL stick is being used, i.e. one that either has not been paired with the pump, or has not been used for an upload to the CareLink website. Check that you have followed *all* the steps in [600 Series pump and CNL preparation](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Prerequisites)
 
 If the problem persists, please make sure you can log into the [European CareLink website](https://carelink.minimed.eu) via a browser on your device before reporting a new issue.
 
@@ -32,7 +32,7 @@ This occurs when the CNL USB stick has not been detected by the Android device
 + Launch the app and press "Get Now". You should get a message that you can't use the USB stick without registering it
 + After registering you should see a "Serial Number: xxxxxxx" under "Registered Devices" with a cross next to it
 
-If this still doesn't work, there might be a problem with your USB cable (can you swap it?), or your device may not support USB OTG. Try the USB OTG troubleshooter on the [Prerequisites page](https://github.com/pazaan/640gAndroidUploader/wiki/Prerequisites)
+If this still doesn't work, there might be a problem with your USB cable (can you swap it?), or your device may not support USB OTG. Try the USB OTG troubleshooter on the [Prerequisites page](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Prerequisites)
 
 Unfortunately there is sometimes misleading information about whether a particular Android device supports USB OTG, and there have been cases where different versions of Android on the same device have given different results. 
 
@@ -48,7 +48,7 @@ This may catch you out if you have been swapping CNLs.
 It's also essential that the current pump was the last pump used to upload data to the CareLink website.
 This may catch you out if you have received a replacement pump.
 
-Please check that you have followed *all* the steps in [640G and CNL preparation](https://github.com/pazaan/640gAndroidUploader/wiki/Prerequisites)
+Please check that you have followed *all* the steps in [600 Series pump and CNL preparation](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Prerequisites)
 
 ----
 
@@ -60,7 +60,7 @@ Check your USB OTG cable (can you swap it?), and also check the USB socket in th
 
 ----
 
-#### There are gaps in the data being uploaded to the Nightcout website / 
+#### There are gaps in the data being uploaded to the Nightscout website / 
 #### The app says `Internet connection error` even though there is internet
 
 In order to upload your pump data to Nightscout, your Android device must maintain an internet data connection - either using mobile data (3G or 4G) or over Wi-Fi. Some Android devices may be (pre-)set with various strategies to save power and extend battery life, for example when it detects the device is not in use or thinks no background data is required. 
@@ -78,8 +78,8 @@ If you’re using Wi-Fi connectivity, for example whilst at home or at school pl
 + Review the Power Management settings – ideally all options should be `Off`
 + However, you may have to turn on some Power Management options to prevent other applications and services (e.g. location services) from draining the battery. If this is the case, please review the options set.
 + In order to maintain the flow of data to Nightscout, either
-  + Make sure that `Mobile Data` and / or `Wi-Fi` is _not_ selected to ensure it can still be accessed by the 640g Uploader
-  + Or _exclude_ the 640g Uploader app from the Power Saving Setting
+  + Make sure that `Mobile Data` and / or `Wi-Fi` is _not_ selected to ensure it can still be accessed by the 600 Series Uploader
+  + Or _exclude_ the 600 Series Uploader app from the Power Saving Setting
 
 **Force connectivity via another App**
 
