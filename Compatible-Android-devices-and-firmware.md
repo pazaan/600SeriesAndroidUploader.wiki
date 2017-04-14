@@ -50,7 +50,7 @@ Phones, tablets, etc.
 
 
 <br/>
-*Please [tell us about](Support) other phones/devices you have used successfully*
+*Please [tell us about](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Support) other phones/devices you have used successfully*
 
 <br>
 
