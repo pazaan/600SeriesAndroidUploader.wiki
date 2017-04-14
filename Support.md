@@ -7,13 +7,15 @@ Please remember that all the support team are volunteers, have family members wi
 
 Thanks for waiting patiently
 
-**The 640g Nightscout Support Team**  
+**The 600 Series Nightscout Support Team**  
 + Lennart Goedhart (@pazaan)  
 + Matt Guy (@LittleDMatt)  
 + David Wright (@wright-david)  
 + Tom Collins (@Bal00)
 + Johan Larsson (@FetBurgas)
 + Paweł Babańczyk (@githubadas) / FB: Pablo Ńczyk
++ Volker Richert (@volkerrichert)
++ Pogman/Stimpy (@pogman)
 
 *We would also like to acknowledge our own support team - our families*
 [//]: # (and probably in the near future some very keen Poles)
