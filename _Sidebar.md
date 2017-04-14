@@ -3,7 +3,7 @@
 
 ##### Getting Started
 + [Prerequisites](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Prerequisites)
-  + [Compatible devices](Compatible Android devices and firmware)
+  + [Compatible devices](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Compatible-Android-devices-and-firmware)
 + [Uploader Installation](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Android-Uploader-Installation)
 
 ##### Project Info
