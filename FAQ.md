@@ -6,7 +6,7 @@
 
 ----
 
-#### [Which Android devices are compatible?](Compatible Android devices and firmware)
+#### [Which Android devices are compatible?](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Compatible-Android-devices-and-firmware)
 
 ----
 
