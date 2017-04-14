@@ -10,18 +10,18 @@ In order to take part in the programme we ask that you please:
     + incorrect data being uploaded to your Nightscout database (e.g. wrong BG values, incorrect timestamps, etc.)
     + drop-outs / gaps in the data
 
-+ Agree to [post any new faults](https://github.com/pazaan/640gAndroidUploader/issues/new) that you observe, filling out the information requested
++ Agree to [post any new faults](https://github.com/pazaan/600SeriesAndroidUploader/issues/new) that you observe, filling out the information requested
 
 + Keep support queries contained to this submission process during the beta test, so that the developers can efficiently identify issues and focus on getting a release candidate with fixes out to everyone as soon as possible
 
-+ Be comfortable with the fact that [support will not always be available](https://github.com/pazaan/640gAndroidUploader/wiki/Support)
++ Be comfortable with the fact that [support will not always be available](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Support)
 
 ## Disclaimer And Warning
 
-This application communicates directly with your 640G pump via the CNL. It only requests for a status update, using similar techniques to those used during a CareLink upload, and during Alpha testing no safety issues have been found.
+This application communicates directly with your 600 Series pump via the CNL. It only requests for a status update, using similar techniques to those used during a CareLink upload, and during Alpha testing no safety issues have been found.
 
 However for your safety please ensure that you:
-+ Disable the remote bolus option on your 640G before using this application
++ Disable the remote bolus option on your 600 Series before using this application
 + Monitor pump performance and BG levels closely whilst using this application
 * Use a spare Contour Next Link 2.4 meter, or have an alternative means of measuring BG levels at all times
 
