@@ -46,6 +46,7 @@ Phones, tablets, etc.
 + Sony Xperia U (4.0)
 + Sony Xperia Z3 Compact (5.1, 6.0)
 + Sony Xperia Z5 Compact (5.1)
++ Xeno J5+ (5.1)
 + ZTE T630 (5.1)
 
 
@@ -53,6 +54,7 @@ Phones, tablets, etc.
 
 Android OS name |Versions
 ----------------|--------
+Nougat | 7.0
 Marshmallow | 6.0
 Lollipop | 5.0, 5.1
 KitKat | 4.4
