@@ -33,7 +33,7 @@ Below is an overview of the steps needed to set up a Nightscout website. For fur
 See this [info about minimum Android features and compatible devices](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Compatible-Android-devices-and-firmware)
 
 ## USB OTG cable
-This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.
+This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.  
   + *e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)*
 <a target="blank" href="https://raw.githubusercontent.com/wiki/pazaan/600SeriesAndroidUploader/images/USB-OTG.jpg"><img src="https://raw.githubusercontent.com/wiki/pazaan/600SeriesAndroidUploader/images/USB-OTG.jpg" width="400"></a>
 
