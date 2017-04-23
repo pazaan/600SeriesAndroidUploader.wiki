@@ -34,7 +34,7 @@ See this [info about minimum Android features and compatible devices](https://gi
 
 ## USB OTG cable
 This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.  
-  + *e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)*
+  + *e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)*  
 <a target="blank" href="https://raw.githubusercontent.com/wiki/pazaan/600SeriesAndroidUploader/images/USB-OTG.jpg"><img src="https://raw.githubusercontent.com/wiki/pazaan/600SeriesAndroidUploader/images/USB-OTG.jpg" width="400"></a>
 
 
