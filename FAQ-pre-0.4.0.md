@@ -2,7 +2,7 @@
 
 ----
 
-_**Note - the information below only applies to versions of the uploader before v0.4.0**_
+_**Note - the information below only applies to releases of the uploader before version 0.4.0**_
 
 ----
 
