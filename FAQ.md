@@ -15,43 +15,6 @@ No you just need to change your upload method - using the Contour Next Link 2.4 
 
 ----
 
-#### When registering the CNL stick, I get a `username or password` error, even though I'm sure they're correct
-
-Unfortunately, when an error occurs on the CareLink website, the server does not distinguish between a login error and an internal server error. 
-
-Also this error has been seen when a new CNL stick is being used, i.e. one that either has not been paired with the pump, or has not been used for an upload to the CareLink website. Check that you have followed *all* the steps in [600 Series pump and CNL preparation](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Prerequisites)
-
-If the problem persists, please make sure you can log into the [European CareLink website](https://carelink.minimed.eu) via a browser on your device before reporting a new issue.
-
-----
-
-#### After registering the CNL I don't get a username/password error, but there are no `Registered Devices` in the list either
-
-This occurs when the CNL USB stick has not been detected by the Android device
-+ Quit the app and unplug and re-plug the CNL. You should see a pop-up asking to give the app access to the USB (check the "remember" flag)
-+ Launch the app and press "Get Now". You should get a message that you can't use the USB stick without registering it
-+ After registering you should see a "Serial Number: xxxxxxx" under "Registered Devices" with a cross next to it
-
-If this still doesn't work, there might be a problem with your USB cable (can you swap it?), or your device may not support USB OTG. Try the USB OTG troubleshooter on the [Prerequisites page](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Prerequisites)
-
-Unfortunately there is sometimes misleading information about whether a particular Android device supports USB OTG, and there have been cases where different versions of Android on the same device have given different results. 
-
-Please carefully research before updating your Android version as updates cannot usually be reversed.
-
-----
-
-#### When I click `Get now` the status shows `Connecting to Contour Next Link` , then `Connected...` but then it says `Timeout communicating with Contour Next Link`
-
-It's essential that the CNL has been used to upload pump data to the CareLink website. 
-This may catch you out if you have been swapping CNLs.
-
-It's also essential that the current pump was the last pump used to upload data to the CareLink website.
-This may catch you out if you have received a replacement pump.
-
-Please check that you have followed *all* the steps in [600 Series pump and CNL preparation](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Prerequisites)
-
-----
-
 #### Sometimes the CNL shows `E86 Software error`
 
 This is due to a communications error between the Android device and the CNL - either due to a poor USB OTG connection, or possibly due to a bug in the uploader.
@@ -121,11 +84,25 @@ If you've solved this for your Android device please let us know!
 
 #### Where can I get a spare Contour Next Link 2.4 ?
 
-Unfortunately these are in very short supply in some countries *(e.g. UK as of May 2016)*
+Usually via Ascensia Diabetes Care - however the CNL can be in very short supply in some countries
 
 Note! 
-If you are thinking of buying from another country, please be aware that units of BG measurement - mg/dL and mmol/L - vary in use between different countries
+If you are thinking of buying from a different country, please be aware that units of BG measurement - mg/dL and mmol/L - vary in use between different countries
 + These *must* match between the pump and the CNL 2.4, otherwise the devices will not connect with each other and therefore will not work with the uploader
 + This *cannot* be changed on the CNL 2.4 by the user, as the setting is "preset and locked" according to the manual, and does not appear in any menus - not even the PIN locked Customer Service sub-menu (we've checked)
+
+----
+
+#### When I click `Get now` the status shows `Connecting to Contour Next Link` , then `Connected...` but then it says `Timeout communicating with Contour Next Link`
+
+If you have received a replacement pump, you need to go to the Android device Settings > Apps and Clear Data and Cache
+
+Obviously the pump and the CNL need to have been paired together
+
+Please also check that you have followed *all* the steps in [600 Series pump and CNL preparation](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Prerequisites)
+
+----
+
+#### [FAQ for releases before v0.4.0](https://github.com/pazaan/600SeriesAndroidUploader/wiki/FAQ-for-releases-before-v0.4.0)
 
 ----
