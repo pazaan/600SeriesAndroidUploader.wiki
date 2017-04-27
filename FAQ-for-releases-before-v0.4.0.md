@@ -1,4 +1,4 @@
-## FAQ pre 0.4.0
+## FAQ for releases before v0.4.0
 
 ----
 
