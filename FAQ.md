@@ -15,11 +15,16 @@ No you just need to change your upload method - using the Contour Next Link 2.4 
 
 ----
 
-#### Sometimes the CNL shows `E86 Software error`
+#### `Error connecting to Contour Next Link` or `E86 Software error`
 
 This is due to a communications error between the Android device and the CNL - either due to a poor USB OTG connection, or possibly due to a bug in the uploader.
 
-Check your USB OTG cable (can you swap it?), and also check the USB socket in the Android device (is the connection loose?). Restart the uploader app, and turn the CNL off and back on again. If necessary 'Clear Data' for the app.
+* Check your USB OTG cable - can you swap it for another?
+* Also check the USB socket in the Android device - is the connection loose?
+* Turn the CNL off and back on again
+* Restart the uploader app
+* Try clearing data for the uploader app - go to Android device Settings > Apps and Clear Data and Cache
+* Make sure you have the latest version of the app installed
 
 ----
 
