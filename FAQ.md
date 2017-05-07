@@ -22,6 +22,7 @@ This is due to a communications error between the Android device and the CNL - e
 * Check your USB OTG cable - can you swap it for another, or if you plug in something like a USB memory stick or hard drive does your Android device recognise it and access it ok?
 * Also check the USB socket in the Android device - is the connection loose?
 * Turn the CNL off and back on again
+* Make sure the CNL is fully charged
 * Restart the uploader app
 * Try clearing data for the uploader app - go to Android device Settings > Apps and Clear Data and Cache
 * Make sure you have the latest version of the app installed
