@@ -19,7 +19,7 @@ No you just need to change your upload method - using the Contour Next Link 2.4 
 
 This is due to a communications error between the Android device and the CNL - either due to a poor USB OTG connection, or possibly due to a bug in the uploader.
 
-* Check your USB OTG cable - can you swap it for another?
+* Check your USB OTG cable - can you swap it for another, or if you plug in something like a USB memory stick or hard drive does your Android device recognise it and access it ok?
 * Also check the USB socket in the Android device - is the connection loose?
 * Turn the CNL off and back on again
 * Restart the uploader app
