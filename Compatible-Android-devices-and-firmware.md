@@ -42,6 +42,7 @@ Phones, tablets, etc.
 + Sony Xperia Active (4.1)
 + Sony Xperia E3 (4.4)
 + Sony Xperia Go (4.0, 4.1)
++ Sony Xperia M2 (5.1)
 + Sony Xperia SP (4.3)
 + Sony Xperia U (4.0)
 + Sony Xperia Z3 Compact (5.1, 6.0)
