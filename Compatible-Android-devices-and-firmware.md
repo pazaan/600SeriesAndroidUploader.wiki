@@ -24,6 +24,8 @@ Phones, tablets, etc.
 + Motorola Moto G 1st generation (5.1)
 + Motorola Moto G 2nd generation (6.0, 5.0)
 + Motorola Moto G 3rd generation (6.0)
++ Motorola DROID Mini (tbc)
++ Motorola Moto Z Play (7.0)
 + One Plus 2 A2003 (6.0 and OxygenOS 3.0.2)
 + Samsung Galaxy Note 2 GT-N7100 (4.4)
 + Samsung Galaxy Note 3 SM-9005 (5.0)
