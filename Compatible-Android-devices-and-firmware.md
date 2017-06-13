@@ -27,6 +27,7 @@ Phones, tablets, etc.
 + Motorola DROID Mini (tbc)
 + Motorola Moto Z Play (7.0)
 + One Plus 2 A2003 (6.0 and OxygenOS 3.0.2)
++ Samsung Galaxy A5 (6.0.1)
 + Samsung Galaxy Note 2 GT-N7100 (4.4)
 + Samsung Galaxy Note 3 SM-9005 (5.0)
 + Samsung Galaxy Note 4 (6.0)
@@ -46,10 +47,13 @@ Phones, tablets, etc.
 + Sony Xperia Go (4.0, 4.1)
 + Sony Xperia M2 (5.1)
 + Sony Xperia SP (4.3)
++ Sony Xperia ST15i ( 4.0.4 )
 + Sony Xperia U (4.0)
 + Sony Xperia Z3 Compact (5.1, 6.0)
 + Sony Xperia Z5 Compact (5.1)
 + Xeno J5+ (5.1)
++ Xiaomi Mi5 (7.0)
++ Xiaomi Redmi Note 3 Pro (6.0)
 + ZTE T630 (5.1)
 
 
