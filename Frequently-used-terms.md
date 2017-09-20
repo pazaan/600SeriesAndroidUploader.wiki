@@ -1,7 +1,7 @@
 Term      |Meaning
 ----------|-----------------
 APK       |Android application package
-BG/BGL  |Blood glucose
+BG/BGL    |Blood glucose
 CGM       |Continuous Glucose Monitor
 CNL       |Contour Next Link
 FAQ       |Frequently asked questions
@@ -12,6 +12,6 @@ OS        |Operating System
 RF        |Radio Frequency
 RSSI      |Received Signal Strength Indicator - a measure of RF power level that a device is receiving
 SBC       |Single board computer
-SG/SGV    |Sensor glucose - the value derived from a CGM sensor
+SG/SGV    |Serum glucose value (e.g. as derived from a CGM sensor)
 URI/URL   |Uniform Resource Identifier / Locator - refers to the path to a resource accessed over the internet / network
 USB       |Universal Serial Bus
