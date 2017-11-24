@@ -13,6 +13,7 @@
 #### Android devices (with OS versions) that have been *confirmed* to work with the uploader
 Phones, tablets, etc.
 
++ Amazon Fire 7" (Fire 5.6)
 + Asus Z010D (5.0)
 + Blackberry Priv (6.0)
 + Hipstreet Flare 3 (4.4)
