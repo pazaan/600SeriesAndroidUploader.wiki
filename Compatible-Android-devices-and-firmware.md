@@ -54,6 +54,7 @@ Phones, tablets, etc.
 + Sony Xperia SP (4.3)
 + Sony Xperia ST15i ( 4.0.4 )
 + Sony Xperia U (4.0)
++ Sony Xperia Z3 (6.0)
 + Sony Xperia Z3 Compact (5.1, 6.0)
 + Sony Xperia Z5 Compact (5.1)
 + Xeno J5+ (5.1)
