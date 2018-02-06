@@ -15,6 +15,7 @@ Phones, tablets, etc.
 
 + Amazon Fire 7"  (Fire 5.6)
 + Amazon Fire 8"  (?version?)
++ ASUS MeMO Pad  (?version?)
 + Asus Z010D  (5.0)
 + Asus Zenfone 3 - ZE552KL  (7.0)
 + Blackberry Priv  (6.0)
