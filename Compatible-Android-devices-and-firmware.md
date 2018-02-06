@@ -36,6 +36,8 @@ Phones, tablets, etc.
 + Motorola (Lenovo) Moto G5 Plus  (7.0)
 + Motorola DROID Mini  (?version?)
 + Motorola DROID Turbo - XT1254  (?version?)
++ Motorola DROID Turbo 2  (?version?)
++ Motorola DROID Turbo Razr Maxx HD  (?version?)
 + Motorola Moto Z Play  (7.0)
 + Motorola Moto Z Play2  (?version?)
 + Nokia 3  (7.0)
