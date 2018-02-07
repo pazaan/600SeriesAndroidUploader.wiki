@@ -1,5 +1,6 @@
 # Support
-Questions can be asked and success stories can be shared via the [Nightscout For Medtronic Facebook group](https://www.facebook.com/groups/Nightscoutformedtroincusersuk/)
+Questions can be asked and success stories can be shared via the [Nightscout For Medtronic Facebook group](https://www.facebook.com/groups/NightscoutForMedtronic)
+
 
 However please note that as we are currently in a Beta phase, support for the project is limited.
 
