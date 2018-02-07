@@ -19,5 +19,3 @@ Thanks for waiting patiently
 + Pogman/Stimpy (@pogman)
 
 *We would also like to acknowledge our own support team - our families*
-[//]: # (and probably in the near future some very keen Poles)
-
