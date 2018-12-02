@@ -10,7 +10,7 @@
 
 ----
 
-#### If I am transferring from the Veo to the 620G/630G/640G/670G do I need to set up a new Azure website etc.?
+#### If I am transferring from the Veo to the 620G/630G/640G/670G do I need to set up a new Nightscout website etc.?
 No you just need to change your upload method - using the Contour Next Link 2.4 as the means to talk with the pump, and changing the uploader app. on your Android device to the 600SeriesAndroidUploader
 
 ----
