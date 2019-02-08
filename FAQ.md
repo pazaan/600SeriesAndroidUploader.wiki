@@ -10,6 +10,10 @@
 
 ----
 
+#### [Can I charge the Android uploading device while it is also connected to the Contour Next Link 2.4?](https://github.com/pazaan/600SeriesAndroidUploader/wiki/FAQ-charging)
+
+----
+
 #### If I am transferring from the Veo to the 620G/630G/640G/670G do I need to set up a new Nightscout website etc.?
 No you just need to change your upload method - using the Contour Next Link 2.4 as the means to talk with the pump, and changing the uploader app. on your Android device to the 600SeriesAndroidUploader
 
@@ -72,18 +76,6 @@ On the 'master' branch IOB is only from manual entries.
 + For more information on IOB see <http://www.nightscout.info/wiki/labs/the-nightscout-iob-cob-website>
 <br>
 + If you know what this all means and are ready to deploy the 'dev' branch go to <https://nightscout.github.io/pages/test-beta/>
-
-----
-
-#### Can I charge the CNL and the Android device at the same time, with the uploader working too?
-
-Good question! Unfortunately this is something that seems to vary between different Android devices, and also between different USB 'Y'-cables / adaptors. 
-
-For example, some people report being able to charge CNL and Android device *and* have the uploader working at the same time (Samsung S4), others report that although both CNL and device could be charged the uploader did not work (Moto G 2nd Gen).
-
-With the current level of knowledge (rather small) we would advise posting a question on the Facebook support group.
-
-If you've solved this for your Android device please let us know!
 
 ----
 
