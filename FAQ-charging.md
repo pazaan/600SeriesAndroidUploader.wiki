@@ -27,9 +27,9 @@ e.g. a replacement back cover that accommodates a larger capacity battery.
 
 ### Using wireless charging
 Note:
+* if your device does not have built-in support for wireless charging, any third party wireless charging kit must not connect to the Android device via the USB port (unfortunately some do)
 * there are a few different wireless charging standards (e.g. Qi) so make sure your Android device and wireless charger are compatible
-* the wireless charging kit must not connect to the Android device via the USB port (unfortunately some do)
-* the Android device must be capable of being charged rapidly enough while it is also providing power to  the CNL2.4 - so choose a charger with the highest power output 
+* the Android device must be capable of being charged rapidly enough while it is also providing power to  the CNL2.4 - so choose a charger with the highest power output
 
 ## Less reliable solutions
 This is where things become rather less clear.
