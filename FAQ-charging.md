@@ -17,9 +17,9 @@ For example, a daytime rig (kindergarten/school/college/work) and a nighttime ri
 
 ### Using more than one battery
 This may be feasible provided that it is possible to 
-* open your Android device 
-* remove/replace the battery
-* charge the battery separately - either using an external charger, or a second device of the same type
+* Open your Android device 
+* Remove/replace the battery
+* Charge the battery separately - either using an external charger, or a second device of the same type
 
 ### Using a bigger battery
 'Extended' battery kits are available for some devices.
@@ -27,9 +27,9 @@ e.g. a replacement back cover that accommodates a larger capacity battery.
 
 ### Using wireless charging
 Note:
-* if your device does not have built-in support for wireless charging, any third party wireless charging kit must not connect to the Android device via the USB port (unfortunately some do)
-* there are a few different wireless charging standards (e.g. Qi) so make sure your Android device and wireless charger are compatible
-* the Android device must be capable of being charged rapidly enough while it is also providing power to  the CNL2.4 - so choose a charger with the highest power output
+* If your device does not have built-in support for wireless charging, any third party wireless charging kit must not connect to the Android device via the USB port (unfortunately some do)
+* There are a few different wireless charging standards (e.g. Qi) so make sure your Android device and wireless charger are compatible
+* The Android device must be capable of being charged rapidly enough while it is also providing power to  the CNL2.4 - so choose a charger with the highest power output
 
 ## Less reliable solutions
 This is where things become rather less clear.
