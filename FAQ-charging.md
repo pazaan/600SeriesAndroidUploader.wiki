@@ -31,6 +31,13 @@ Note:
 * There are a few different wireless charging standards (e.g. Qi) so make sure your Android device and wireless charger are compatible
 * The Android device must be capable of being charged rapidly enough while it is also providing power to  the CNL2.4 - so choose a charger with the highest power output
 
+### Using a laptop or PC
+Note - this method is best suited for the technically minded experienced PC user.
+
+Android is a computer operating system in the same way that Windows, Linux, and MacOS are. Obviously Android was designed for use on portable devices, however it is also possible to run Android on PC hardware.
+
+For further information see http://www.android-x86.org/ and https://www.howtogeek.com/howto/22665/run-android-on-your-netbook-or-desktop/
+
 ## Less reliable solutions
 This is where things become rather less clear.
 
