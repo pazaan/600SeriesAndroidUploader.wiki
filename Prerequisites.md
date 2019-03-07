@@ -33,24 +33,24 @@ Below is an overview of the steps needed to set up a Nightscout website. For fur
 See this [info about minimum Android features and compatible devices](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Compatible-Android-devices-and-firmware)
 
 ## USB OTG cable
-This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL meter to the Android device.  
+This needs to be Micro-USB Male to USB A Female, and is used to connect the CNL 2.4 meter to the Android device.  
   + *e.g. https://www.amazon.co.uk/StarTech-com-5in-Micro-Host-Adapter/dp/B00B4GGW5Q)*  
 <a target="blank" href="https://raw.githubusercontent.com/wiki/pazaan/600SeriesAndroidUploader/images/USB-OTG.jpg"><img src="https://raw.githubusercontent.com/wiki/pazaan/600SeriesAndroidUploader/images/USB-OTG.jpg" width="400"></a>
 
 
 ## Contour Next Link 2.4 BG meter  
-It is strongly recommended to use a *spare* CNL meter for uploading data from your 600 Series pump, although you can use your main meter if required.
+It is strongly recommended to use a *spare* CNL 2.4 meter for uploading data from your 600 Series pump, although you can use your main meter if required.
 
 ## Medtronic 600 Series insulin pump 
 Your usual pump
 
 # Next steps
 
-## 600 Series pump and CNL preparation
+## 600 Series pump and CNL 2.4 preparation
 1. Ensure that the batteries are in a good state of charge on all the devices
 1. On your pump check that the time is set correctly
     > **Glucose readings with timestamps from the future will cause problems for your Nightscout website!**
-1. The CNL meter and the pump must be been paired / 'connected' with each other ([watch the instruction video](https://www.youtube.com/watch?v=f0BfRv2FU6w&t=60s) or follow the steps below)
+1. The CNL 2.4 meter and the pump must be been paired / 'connected' with each other ([watch the instruction video](https://www.youtube.com/watch?v=f0BfRv2FU6w&t=60s) or follow the steps below)
     1. Place the Contour Next Link 2.4 meter and the 600 Series pump near each other
     1. On the meter:
         1. Go to `Setup` > `Pump Options` > `Connect to pump`
@@ -72,7 +72,7 @@ Your usual pump
     1. On the meter:
         1. Check that the serial number of the discovered device matches your pump
         1. If the serial numbers match, select `Next`
-1. Although the 600SeriesAndroidUploader only reads status information via the CNL, to help ensure safety it is strongly recommended that you disable the remote bolus feature:
+1. Although the 600SeriesAndroidUploader only reads status information via the CNL 2.4, to help ensure safety it is strongly recommended that you disable the remote bolus feature:
     1. Go to the `Remote Bolus` screen on the 600 Series pump: `Menu` > `Utilities` > `Remote Bolus`  
     1. Select `Remote Bolus` to turn the feature off  
     1. Select `Save`  

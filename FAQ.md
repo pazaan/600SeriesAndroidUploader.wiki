@@ -21,12 +21,12 @@ No you just need to change your upload method - using the Contour Next Link 2.4 
 
 #### `Error connecting to Contour Next Link` or `E86 Software error`
 
-This is due to a communications error between the Android device and the CNL - either due to a poor USB OTG connection, or possibly due to a bug in the uploader.
+This is due to a communications error between the Android device and the CNL 2.4 - either due to a poor USB OTG connection, or possibly due to a bug in the uploader.
 
 * Check your USB OTG cable - can you swap it for another, or if you plug in something like a USB memory stick or hard drive does your Android device recognise it and access it ok?
 * Also check the USB socket in the Android device - is the connection loose?
-* Turn the CNL off and back on again
-* Make sure the CNL is fully charged
+* Turn the CNL 2.4 off and back on again
+* Make sure the CNL 2.4 is fully charged
 * Restart the uploader app
 * Try clearing data for the uploader app - go to Android device Settings > Apps and Clear Data and Cache
 * Make sure you have the latest version of the app installed
@@ -82,7 +82,7 @@ On the 'master' branch IOB is only from manual entries.
 
 #### Where can I get a spare Contour Next Link 2.4 ?
 
-Usually via Ascensia Diabetes Care - however the CNL can be in very short supply in some countries
+Usually via Ascensia Diabetes Care - however the CNL 2.4 can be in very short supply in some countries
 
 Note! 
 If you are thinking of buying from a different country, please be aware that units of BG measurement - mg/dL and mmol/L - vary in use between different countries
@@ -95,9 +95,9 @@ If you are thinking of buying from a different country, please be aware that uni
 
 If you have received a replacement pump, you need to go to the Android device Settings > Apps and Clear Data and Cache
 
-Obviously the pump and the CNL need to have been paired together
+Obviously the pump and the CNL 2.4 need to have been paired together
 
-Please also check that you have followed *all* the steps in [600 Series pump and CNL preparation](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Prerequisites)
+Please also check that you have followed *all* the steps in [600 Series pump and CNL 2.4 preparation](https://github.com/pazaan/600SeriesAndroidUploader/wiki/Prerequisites)
 
 ----
 

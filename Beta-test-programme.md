@@ -18,7 +18,7 @@ In order to take part in the programme we ask that you please:
 
 ## Disclaimer And Warning
 
-This application communicates directly with your 600 Series pump via the CNL. It only requests for a status update, using similar techniques to those used during a CareLink upload, and during Alpha testing no safety issues have been found.
+This application communicates directly with your 600 Series pump via the CNL 2.4. It only requests for a status update, using similar techniques to those used during a CareLink upload, and during Alpha testing no safety issues have been found.
 
 However for your safety please ensure that you:
 + Disable the remote bolus option on your 600 Series before using this application

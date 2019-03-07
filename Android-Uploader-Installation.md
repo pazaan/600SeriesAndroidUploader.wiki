@@ -8,7 +8,7 @@ Please make sure that you have everything you need as outlined on the [prerequis
 1. Navigate to `Settings > Security`
 1. Turn on the `Unknown Sources` setting (this allows you to install APK files from outside of the Google Play Store)  
  + *Note - you can turn this off again after you have completed the APK installation*
-1. Do not connect the CNL USB stick yet
+1. Do not connect the CNL 2.4 USB stick yet
  
 ## Install the APK 
 1. Download the APK to your device from [here](https://github.com/pazaan/600SeriesAndroidUploader/releases/)

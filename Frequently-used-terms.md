@@ -5,7 +5,7 @@ BG/BGL    |Blood glucose
 BWP       |Bolus Wizard preview
 CAGE      |Cannula age
 CGM       |Continuous Glucose Monitor
-CNL       |Contour Next Link
+CNL 2.4   |Contour Next Link 2.4 blood glucose meter
 COB       |Carbs-on-board
 FAQ       |Frequently asked questions
 Firmware  |Software in electronic devices
