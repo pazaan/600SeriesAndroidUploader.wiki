@@ -22,7 +22,7 @@ Please make sure that you have everything you need as outlined on the [prerequis
   1. Select the BG units you want to use - mg/dl or mmol/l
   1. Set the `REST API Upload` option to `on` 
   1. For release 0.2.x and above
-      1. Set the `Nightscout URL` to `https://your.nightscout.site/'
+      1. Set the `Nightscout URL` to `https://your.nightscout.site/`
       1. Set the `API Secret ` to the same setting as used in your Nightscout website
   1. For release 0.1.x
       1. Set the `API BASE URL` to `yourapisecret@https://your.nightscout.site/api/v1/`   
