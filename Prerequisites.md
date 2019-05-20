@@ -8,7 +8,7 @@ Below is an overview of the steps needed to set up a Nightscout website. For fur
 
 + Create mLab account and database
 + Create a Github account and fork a copy of the [Nightscout CGM-Remote-Monitor] (https://github.com/nightscout/cgm-remote-monitor) website - choosing 'dev' or 'master' branch (see notes below)
-+ Create an Azure web app
++ Create an hosted (Azure/Heroku/other VPS) web app
   + Double check that you have selected the *free* pricing tier
   + Under Application Settings...
     + ... in App settings section, on a new line into the 'Key' box add "ENABLE" and in the 'Value' box add "careportal basal rawbg cob iob cage bwp upbat sage pump"  (don't include the "")
